@@ -1,0 +1,63 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: autel-evo-ii-pro-v3
+model_name: Autel EVO II Pro V3
+aliases:
+- EVO II Pro V3
+- Autel EVO 2 Pro V3
+manufacturer: Autel Robotics
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The Autel EVO II Pro V3 is a foldable quadcopter built around a 1-inch 6K camera sensor with
+  an adjustable aperture. It is a prosumer-grade aerial imaging platform offering long-range HD transmission
+  and obstacle avoidance. The drone is part of Autel's EVO II V3 lineup and is marketed for professional
+  photography, inspection and mapping work.
+length_mm: 457.0
+width_mm: 558.0
+height_mm: 108.0
+diagonal_mm: 397.0
+weight_g: 1191.0
+mtow_g: 1270.0
+max_speed_kmh: 72.0
+range_km: 25.0
+endurance_min: 39.0
+max_altitude_m: 5000.0
+max_payload_g: null
+control_freq_bands:
+- 900MHz
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 900MHz
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: Autel SkyLink 2.0
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+- GLONASS
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID (via firmware update)
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Foldable quadcopter with Autel's signature bright orange body shell and folding arms;
+  gimbal-stabilized camera mounted at the nose; folded dimensions are compact at 230x130x108 mm.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,length_mm,width_mm,height_mm,diagonal_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://shop.autelrobotics.com/pages/evo-ii-pro-v3-specifications-aircraft
+  retrieved_at: '2026-06-15'
+- field: control_protocol,description
+  url_or_citation: https://www.autelpilot.com/blogs/drone-technology/what-is-the-autel-skylink-transmission
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://dronedj.com/2023/09/04/autel-drone-faa-remote-id/
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country,category,airframe,visual_identifiers
+  url_or_citation: https://www.autelrobotics.com/productdetail/evo-ii-pro-drones/
+  retrieved_at: '2026-06-15'

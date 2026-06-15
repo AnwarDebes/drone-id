@@ -1,0 +1,60 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-avata-2
+model_name: DJI Avata 2
+aliases:
+- Avata 2
+manufacturer: DJI
+manufacturer_country: CN
+category: racing
+airframe: multirotor
+description: The DJI Avata 2 is a compact ducted FPV cinewhoop drone released in 2024 and designed for
+  immersive first-person-view flight with DJI Goggles 3. It features fully enclosed propeller guards,
+  the O4 video transmission system, and Normal, Sport, and Manual flight modes. It targets cinematic FPV
+  pilots wanting a durable, crash-resistant FPV platform.
+length_mm: 185.0
+width_mm: 212.0
+height_mm: 64.0
+diagonal_mm: null
+weight_g: 377.0
+mtow_g: null
+max_speed_kmh: 97.0
+range_km: 13.0
+endurance_min: 23.0
+max_altitude_m: 5000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: DJI O4
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Small, rounded single-body ducted cinewhoop with four fully enclosed propeller shrouds
+  (prop guards) integrated into the airframe. Forward-facing camera on a single-axis tilt gimbal at the
+  nose, low and flat profile, designed to bounce off obstacles and fly through tight spaces.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: '*'
+  url_or_citation: https://www.dji.com/avata-2/specs
+  retrieved_at: '2026-06-15'
+- field: control_protocol,control_freq_bands,video_freq_bands
+  url_or_citation: https://oscarliang.com/dji-avata-2/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'
+- field: category,visual_identifiers,description
+  url_or_citation: https://dronedj.com/2024/05/02/list-dji-drone-remote-id/
+  retrieved_at: '2026-06-15'

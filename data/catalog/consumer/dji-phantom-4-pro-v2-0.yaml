@@ -1,0 +1,55 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-phantom-4-pro-v2-0
+model_name: DJI Phantom 4 Pro V2.0
+aliases:
+- Phantom 4 Pro V2
+- Phantom 4 Pro V2.0
+- P4P V2.0
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Phantom 4 Pro V2.0 is a prosumer aerial photography quadcopter released in 2018 with
+  a 1-inch 20MP camera on a 3-axis gimbal. It is the classic white Phantom airframe updated with the OcuSync
+  2.0 transmission system and quieter propulsion. It targets photographers and professionals needing high-quality
+  stabilized aerial imaging.
+length_mm: null
+width_mm: null
+height_mm: null
+diagonal_mm: 350.0
+weight_g: 1375.0
+mtow_g: null
+max_speed_kmh: 72.0
+range_km: null
+endurance_min: 30.0
+max_altitude_m: 6000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI OcuSync 2.0
+gnss_support:
+- GPS
+- GLONASS
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID (firmware V01.00.70.17 or later)
+radar_cross_section_class: null
+acoustic_notes: V2.0 revision introduced redesigned low-noise propellers (FlyerProps) and updated ESCs
+  that reduce flight noise compared to the original Phantom 4 Pro.
+visual_identifiers: null
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,diagonal_mm,weight_g,max_speed_kmh,endurance_min,max_altitude_m,gnss_support,control_freq_bands,video_freq_bands,control_protocol
+  url_or_citation: https://www.dji.com/support/product/phantom-4-pro-v2
+  retrieved_at: '2026-06-15'
+- field: control_protocol,acoustic_notes
+  url_or_citation: https://dronedj.com/2018/05/08/dji-quietly-releases-the-phantom-4-pro-v2-0-photos-specs-available-starting-today/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'

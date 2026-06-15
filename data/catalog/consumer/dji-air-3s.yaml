@@ -1,0 +1,61 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-air-3s
+model_name: DJI Air 3S
+aliases:
+- Air 3S
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Air 3S is a foldable consumer camera quadcopter released in 2024 as the successor
+  to the Air 3. It retains a dual-camera layout but upgrades the wide-angle camera to a 1-inch CMOS sensor
+  alongside a 70mm medium telephoto, and adds a forward-facing LiDAR for nighttime obstacle sensing. It
+  uses DJI's O4 transmission system and supports omnidirectional obstacle sensing.
+length_mm: 266.11
+width_mm: 325.47
+height_mm: 106.0
+diagonal_mm: null
+weight_g: 724.0
+mtow_g: null
+max_speed_kmh: 75.6
+range_km: 32.0
+endurance_min: 45.0
+max_altitude_m: 6000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: O4
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Foldable grey quadcopter visually very similar to the Air 3, with a dual-lens gimbal
+  camera. Key distinguishing feature is the forward-facing LiDAR module on the nose prow above the gimbal
+  (absent on the Air 3), plus a larger main-camera housing for the 1-inch sensor. Omnidirectional fisheye
+  obstacle sensors on top and bottom.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,description,weight_g,length_mm,width_mm,height_mm,max_speed_kmh,endurance_min,max_altitude_m,range_km,control_freq_bands,video_freq_bands,control_protocol,gnss_support
+  url_or_citation: https://www.dji.com/air-3s/specs
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en&documentType=artical&paperDocType=paper
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers,description
+  url_or_citation: https://www.heliguy.com/blogs/posts/dji-air-3s-vs-dji-air-3-vs-dji-air-2s/
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country,category,airframe
+  url_or_citation: https://www.dji.com/air-3s
+  retrieved_at: '2026-06-15'

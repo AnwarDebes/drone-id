@@ -1,0 +1,91 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: orlan-10
+model_name: Orlan-10
+aliases:
+- Orlan-10
+- Орлан-10
+- STC Orlan-10
+- Orlan-10E
+manufacturer: Special Technology Center
+manufacturer_country: RU
+category: military_isr
+airframe: fixed_wing
+description: The Orlan-10 is a small Russian reconnaissance and surveillance (ISR) unmanned aerial vehicle
+  developed by the Special Technology Center (STC) of Saint Petersburg, widely reported in open-source
+  defense analyses. It is a catapult-launched, parachute-recovered fixed-wing aircraft with a composite
+  fuselage, a high/shoulder-mounted wing, and a nose-mounted piston engine, typically carrying electro-optical,
+  infrared or signals-intelligence payloads. Figures below are open-source intelligence estimates rather
+  than manufacturer-published specifications.
+length_mm: 2000.0
+width_mm: 3100.0
+height_mm: null
+diagonal_mm: null
+weight_g: 12500.0
+mtow_g: 16500.0
+max_speed_kmh: 150.0
+range_km: 120.0
+endurance_min: 960.0
+max_altitude_m: 5000.0
+max_payload_g: 6000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Operated via a radio command/datalink to a ground control station (with autonomous waypoint
+  navigation also reported); open-source reporting has noted a control link operating around 930 MHz,
+  though this is not a manufacturer-published figure and no formal band designation is given in credible
+  sources. Imagery/telemetry are downlinked to the ground station, with a relay airframe used to extend
+  reach.
+gnss_support:
+- GPS
+- GLONASS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: Powered by a small single-cylinder four-stroke piston engine (open-source teardowns identify
+  Saito-made glow/gasoline units such as the FA-62B / FG-61TS class, on the order of ~0.71 kW, running
+  on AI-95-grade fuel) driving a two-blade nose-mounted (tractor) propeller, producing a light-aircraft-like
+  buzzing engine sound. No verified quantitative acoustic measurements appear in cited public sources.
+visual_identifiers: 'Small fixed-wing reconnaissance UAV with a high/shoulder-mounted straight wing (wingspan
+  ~3.1 m), a slender composite fuselage (~2 m), and a single vertical fin with a low-mounted horizontal
+  tailplane. Distinctive nose-mounted two-blade tractor propeller (engine in the nose). No landing gear:
+  launched from a folding catapult and recovered by parachute.'
+reference_image_urls: []
+data_confidence: partial
+sources:
+- field: '*'
+  url_or_citation: https://en.wikipedia.org/wiki/Orlan-10
+  retrieved_at: '2026-06-15'
+- field: model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,max_payload_g,acoustic_notes,visual_identifiers,control_protocol,category,airframe
+  url_or_citation: https://www.airforce-technology.com/projects/orlan-10-unmanned-aerial-vehicle-uav/
+    (wingspan 3.1 m, length 2.0 m, empty 12.5 kg, MTOW 16.5 kg, cruise 110 km/h, max 150 km/h, control/telemetry
+    range 120-600 km, endurance ~18 h, ceiling 5 km, nose-mounted two-blade tractor propeller, catapult
+    launch, parachute recovery, STC St Petersburg)
+  retrieved_at: '2026-06-15'
+- field: width_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,max_payload_g,acoustic_notes,visual_identifiers
+  url_or_citation: 'GlobalSecurity.org, ''Orlan-10'' (https://www.globalsecurity.org/military/world/russia/orlan-10.htm):
+    wingspan ''more than 3 m'', payload ~5 kg, ceiling up to ~5 km, control radius 120-600 km, gasoline
+    engine on AI-95 fuel; gives a higher operating-weight figure (~14-18 kg) and a higher max speed (up
+    to ~170 km/h), recorded here as alternatives.'
+  retrieved_at: '2026-06-15'
+- field: weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,acoustic_notes,visual_identifiers
+  url_or_citation: https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=1877
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,gnss_support,manufacturer,manufacturer_country,acoustic_notes
+  url_or_citation: https://en.wikipedia.org/wiki/STC_Orlan-10
+  retrieved_at: '2026-06-15'
+- field: gnss_support,acoustic_notes
+  url_or_citation: 'RUSI, ''The Orlan Complex: Tracking the Supply Chains of Russia''s Most Successful
+    UAV'' (https://static.rusi.org/SR-Orlan-complex-web-final.pdf): documents the Orlan-10 navigation
+    module built on u-blox GNSS receivers (LEA-6N, later NEO-M8 class) supporting GPS/GLONASS (also QZSS/BeiDou/Galileo-capable)
+    paired with a Russian MNP-M7, and a Saito-class piston engine; component teardowns corroborated by
+    InformNapalm and the Kyiv School of Economics ''Foreign Components in Russian Military Drones'' report.'
+  retrieved_at: '2026-06-15'
+- field: control_protocol,control_freq_bands,video_freq_bands
+  url_or_citation: https://www.armadainternational.com/2022/09/russian-drone-operations/ (reports Orlan-10
+    control link around 930 MHz; no formal frequency-band designation published, so band arrays left empty)
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: Not subject to civil Remote ID broadcast standards (FAA 14 CFR Part 89 / EU Delegated
+    Regulation 2019/945 & 2019/947 apply to civil/commercial UAS); this is a military reconnaissance UAV
+    and does not implement civil Remote ID. No public source reports any Remote ID capability.
+  retrieved_at: '2026-06-15'

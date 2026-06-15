@@ -1,0 +1,61 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: wingtraone-gen-ii
+model_name: WingtraOne GEN II
+aliases:
+- WingtraOne Gen II
+- Wingtra One Gen II
+manufacturer: Wingtra
+manufacturer_country: CH
+category: vtol
+airframe: hybrid_vtol
+description: The WingtraOne GEN II is a professional tail-sitter VTOL fixed-wing mapping and survey drone.
+  It takes off and lands vertically on its tail, then transitions to efficient fixed-wing forward flight
+  for area coverage. It carries survey-grade camera payloads and offers PPK positioning for centimeter-level
+  absolute accuracy.
+length_mm: null
+width_mm: 1250.0
+height_mm: 680.0
+diagonal_mm: null
+weight_g: 3700.0
+mtow_g: 4800.0
+max_speed_kmh: 57.6
+range_km: 10.0
+endurance_min: 59.0
+max_altitude_m: 4800.0
+max_payload_g: 800.0
+control_freq_bands:
+- 2.4GHz
+video_freq_bands: []
+control_protocol: 2.4 GHz FHSS telemetry link (WingtraOne Telemetry 2.4) with 2.4 GHz FrSky Taranis X9D
+  Plus RC
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: FAA Remote ID
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Tail-sitter VTOL fixed-wing with a 125 cm wingspan and a straight wing carrying two
+  forward propellers; rests vertically on its tail for take-off and landing. EASA C3 class identification
+  label.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description
+  url_or_citation: https://wingtra.com/mapping-drone-wingtraone/technical-specifications/
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g,max_speed_kmh,endurance_min,remote_id_supported,remote_id_standard
+  url_or_citation: https://wingtra.com/mapping-drone-wingtraone/technical-specifications/
+  retrieved_at: '2026-06-15'
+- field: width_mm,height_mm,weight_g,gnss_support,range_km,max_altitude_m
+  url_or_citation: https://gtt.com.sa/wp-content/uploads/2020/05/Wingtra-Technical-Specifications-gen-II.pdf
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,control_protocol
+  url_or_citation: https://gtt.com.sa/wp-content/uploads/2020/05/Wingtra-Technical-Specifications-gen-II.pdf
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://wingtra.com/mapping-drone-wingtraone/technical-specifications/
+  retrieved_at: '2026-06-15'

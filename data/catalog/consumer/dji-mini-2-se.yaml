@@ -1,0 +1,54 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-mini-2-se
+model_name: DJI Mini 2 SE
+aliases: []
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Mini 2 SE is an ultralight sub-250 g folding camera quadcopter aimed at beginners
+  and casual aerial photographers. It pairs a 3-axis gimbal-stabilized 12 MP camera with DJI O2 video
+  transmission and automated QuickShot flight modes. As a foldable compact drone with a takeoff weight
+  of 246 g, it is positioned in the entry-level segment of the consumer Mini line.
+length_mm: 138.0
+width_mm: 81.0
+height_mm: 58.0
+diagonal_mm: null
+weight_g: 246.0
+mtow_g: null
+max_speed_kmh: 57.6
+range_km: 10.0
+endurance_min: 31.0
+max_altitude_m: 4000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O2
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact gray foldable quadcopter with four folding arms and a takeoff weight of 246
+  g. Front-mounted 3-axis gimbal camera, no forward obstacle-sensing sensors. Folded body measures 138x81x58
+  mm; identical airframe to the DJI Mini 4K.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,category,airframe,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support,description,visual_identifiers
+  url_or_citation: https://www.dji.com/mini-2-se/specs
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: https://dronelife.com/2022/09/16/top-models-dji-drones-ready-for-remote-id/
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country
+  url_or_citation: https://en.wikipedia.org/wiki/DJI
+  retrieved_at: '2026-06-15'

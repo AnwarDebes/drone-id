@@ -1,0 +1,61 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: sensefly-ebee-x
+model_name: senseFly eBee X
+aliases:
+- eBee X
+- AgEagle eBee X
+manufacturer: senseFly
+manufacturer_country: CH
+category: fixed_wing
+airframe: fixed_wing
+description: The senseFly eBee X is a professional fixed-wing mapping and surveying drone built around
+  an expanded polypropylene (EPP) foam flying-wing airframe. It is hand-launched and belly-lands, and
+  is flown with senseFly's eMotion flight planning software via a 2.4 GHz ground modem. It supports interchangeable
+  survey-grade camera payloads and optional RTK/PPK for centimeter-level accuracy.
+length_mm: null
+width_mm: 1160.0
+height_mm: null
+diagonal_mm: null
+weight_g: 1400.0
+mtow_g: 1600.0
+max_speed_kmh: 110.0
+range_km: 8.0
+endurance_min: 90.0
+max_altitude_m: null
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+video_freq_bands: []
+control_protocol: 2.4 GHz radio link to eMotion via USB ground modem
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: true
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact white/grey EPP foam flying-wing (blended wing-body) with a 116 cm wingspan,
+  detachable wings, no conventional tail, and a front-mounted pusher propeller. Hand-launched.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe
+  url_or_citation: https://dronespec.dronedesk.io/ageagle-ebee-x
+  retrieved_at: '2026-06-15'
+- field: width_mm,max_speed_kmh,range_km,endurance_min
+  url_or_citation: https://dronespec.dronedesk.io/ageagle-ebee-x
+  retrieved_at: '2026-06-15'
+- field: weight_g,mtow_g,endurance_min,remote_id_supported
+  url_or_citation: https://enterprise.dronenerds.com/commercial-drone-platforms/sensefly-ebee-x/
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,control_protocol,gnss_support
+  url_or_citation: https://www.manualslib.com/manual/1697391/Sensefly-Ebee-X.html
+  retrieved_at: '2026-06-15'
+- field: gnss_support,range_km
+  url_or_citation: https://www.aemmesurveying.it/en/sensefly-ebee-x/
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers
+  url_or_citation: https://www.suasnews.com/2019/06/comparing-the-professional-drones-wingtraone-vs-ebee-x-phantom-4-rtk-and-quantix/
+  retrieved_at: '2026-06-15'

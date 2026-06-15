@@ -1,0 +1,65 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: autel-dragonfish-pro
+model_name: Autel Dragonfish Pro
+aliases:
+- Dragonfish Pro
+- Autel Robotics Dragonfish Pro
+manufacturer: Autel Robotics
+manufacturer_country: CN
+category: vtol
+airframe: hybrid_vtol
+description: The Autel Dragonfish Pro is a tilt-rotor VTOL fixed-wing unmanned aircraft built for long-endurance
+  professional missions such as surveillance, mapping, and inspection. It combines vertical takeoff and
+  landing with efficient fixed-wing cruise flight and supports interchangeable gimbal payloads. It is
+  the largest variant in the Dragonfish series.
+length_mm: 1650.0
+width_mm: 3040.0
+height_mm: 460.0
+diagonal_mm: null
+weight_g: 14500.0
+mtow_g: 17000.0
+max_speed_kmh: 108.0
+range_km: 30.0
+endurance_min: 180.0
+max_altitude_m: 6000.0
+max_payload_g: 2500.0
+control_freq_bands:
+- 915MHz
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 915MHz
+- 2.4GHz
+- 5.8GHz
+control_protocol: null
+gnss_support:
+- GPS
+- GLONASS
+- BEIDOU
+- GALILEO
+remote_id_supported: null
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Twin-boom fixed-wing airframe with a high straight wing of roughly 3.04 m span and
+  a forward-mounted gimbal payload under the fuselage nose. Four tilt-rotors (tilt-rotor VTOL configuration)
+  transition between vertical lift and horizontal cruise. Light grey/white fuselage with Autel branding.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,category,airframe,length_mm,width_mm,height_mm,weight_g,mtow_g,max_payload_g,endurance_min,max_speed_kmh,range_km,max_altitude_m,control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://www.infinitdrones.com/products/autel-dragonfish-pro
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,mtow_g,max_payload_g,endurance_min,max_speed_kmh,max_altitude_m
+  url_or_citation: https://www.airforce-technology.com/projects/dragonfish-vtol-unmanned-aerial-vehicle-uav-usa/
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://shop.autelrobotics.com/pages/dragonfish-specification
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country,description,category,airframe
+  url_or_citation: https://www.gpsworld.com/autel-robotics-tilt-rotor-dragonfish-lite-and-pro-uavs-available-in-us/
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://www.airforce-technology.com/projects/dragonfish-vtol-unmanned-aerial-vehicle-uav-usa/
+  retrieved_at: '2026-06-15'

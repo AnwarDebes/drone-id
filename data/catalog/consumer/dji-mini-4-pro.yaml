@@ -1,0 +1,54 @@
+# DJI Mini 4 Pro. Consumer sub-249g camera quadcopter.
+# manufacturer_country = CN (DJI is a Chinese company). This says nothing about
+# who operates any given unit.
+model_name: DJI Mini 4 Pro
+aliases:
+  - Mini 4 Pro
+manufacturer: DJI
+manufacturer_country: CN
+slug: dji-mini-4-pro
+category: consumer
+airframe: multirotor
+description: >-
+  The DJI Mini 4 Pro is a sub-249 g foldable consumer camera quadcopter in the
+  ultralight mini-drone segment. It carries a 1/1.3-inch CMOS camera capable of
+  4K/60fps HDR video, omnidirectional obstacle sensing, and the DJI O4 video
+  transmission system. Its takeoff weight under 250 g places it in the lightest
+  regulatory drone category in many jurisdictions.
+
+# physical
+length_mm: 148        # folded
+width_mm: 94          # folded
+height_mm: 64         # folded
+weight_g: 249         # DJI states "< 249 g" takeoff weight
+
+# performance
+max_speed_kmh: 57.6   # 16 m/s (S mode)
+range_km: 20          # O4 max video transmission distance (FCC); 10 km CE/SRRC/MIC
+endurance_min: 34     # standard battery; 45 min with Battery Plus
+max_altitude_m: 4000  # max takeoff altitude (standard battery)
+
+# comms
+control_freq_bands: ["2.4GHz", "5.2GHz", "5.8GHz"]
+video_freq_bands: ["2.4GHz", "5.2GHz", "5.8GHz"]
+control_protocol: DJI O4
+gnss_support: ["GPS", "GALILEO", "BEIDOU"]   # DJI does not list GLONASS for this model
+
+# detection signatures
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+visual_identifiers: >-
+  Foldable sub-249g quadcopter with four arms; gray/light body with a forward
+  gimbal-mounted 1/1.3-inch camera. Folded 148x94x64 mm; unfolded with propellers
+  about 298x373x101 mm.
+
+reference_image_urls: []
+
+data_confidence: verified
+sources:
+  - field: "length_mm, width_mm, height_mm, weight_g, max_speed_kmh, max_altitude_m, endurance_min, range_km, control_freq_bands, video_freq_bands, control_protocol, gnss_support, visual_identifiers, description"
+    url_or_citation: "https://www.dji.com/mini-4-pro/specs"
+    retrieved_at: 2026-06-14
+  - field: "remote_id_supported, remote_id_standard"
+    url_or_citation: "https://support.dji.com/help/content?customId=en-us03400007747 (DJI FAA Remote ID Compliance FAQ; lists Mini 4 Pro as ASTM F3411-22a-RID-B)"
+    retrieved_at: 2026-06-14

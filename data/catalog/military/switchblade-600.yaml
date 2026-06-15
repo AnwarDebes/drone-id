@@ -1,0 +1,71 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: switchblade-600
+model_name: Switchblade 600
+aliases:
+- Switchblade 600 Block 2
+manufacturer: AeroVironment
+manufacturer_country: US
+category: military_strike
+airframe: fixed_wing
+description: The Switchblade 600 is a larger man-portable tube-launched loitering munition produced by
+  AeroVironment, positioned as the heavier counterpart to the Switchblade 300. It is an electrically powered
+  fixed-wing system in the medium man-portable size class (roughly 1.3 m airframe length) carried as an
+  all-up round in a launch tube. The munition is ejected from the tube, after which its tandem wings and
+  tail deploy for flight.
+length_mm: 1300.0
+width_mm: null
+height_mm: null
+diagonal_mm: null
+weight_g: 16300.0
+mtow_g: 30800.0
+max_speed_kmh: 185.0
+range_km: 100.0
+endurance_min: 50.0
+max_altitude_m: null
+max_payload_g: null
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Operator-in-the-loop via a tablet/touchscreen fire control system over encrypted data
+  links with secure (anti-spoofing) GPS navigation; provides stabilized high-resolution EO/IR video with
+  wave-off and recommit capability. Block 2 adds a Silvus MANET radio for networked control.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Cylindrical tube-launched munition substantially larger than the Switchblade 300;
+  foldable tandem (front and rear) wings and tail surfaces stow flush for tube carriage and deploy after
+  ejection. Airframe length approximately 1.3 m; launch-tube diameter approximately 150 mm. Block 2 noted
+  with IP67 maritime hardening.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,category,airframe,max_speed_kmh,endurance_min,range_km,weight_g,mtow_g,control_protocol,gnss_support,visual_identifiers,aliases
+  url_or_citation: https://www.avinc.com/lms/switchblade-600-block2
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,range_km,endurance_min,control_protocol
+  url_or_citation: https://www.avinc.com/lms/switchblade-600
+  retrieved_at: '2026-06-15'
+- field: length_mm,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/AeroVironment_Switchblade
+  retrieved_at: '2026-06-15'
+- field: length_mm,gnss_support,visual_identifiers,max_speed_kmh
+  url_or_citation: https://www.armyrecognition.com/military-products/army/unmanned-systems/unmanned-aerial-vehicles/switchblade-600-loitering-munition
+  retrieved_at: '2026-06-15'
+- field: airframe,visual_identifiers
+  url_or_citation: http://www.designation-systems.net/dusrm/app4/switchblade.html
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,endurance_min,visual_identifiers
+  url_or_citation: https://www.army-technology.com/projects/switchblade-tactical-missile-system/
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country
+  url_or_citation: AeroVironment, Inc. is a US company headquartered in Arlington, Virginia (https://www.avinc.com)
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: FAA Remote ID rule, 14 CFR Part 89, applies to civil unmanned aircraft registered/required
+    to be registered under 14 CFR Parts 47/48; US Government (military) aircraft fall outside this civil
+    consumer requirement. The Switchblade 600 is a military loitering munition and does not implement
+    FAA Remote ID. (https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89)
+  retrieved_at: '2026-06-15'

@@ -1,0 +1,67 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-matrice-300-rtk
+model_name: DJI Matrice 300 RTK
+aliases:
+- M300 RTK
+- Matrice 300 RTK
+- M300
+manufacturer: DJI
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The DJI Matrice 300 RTK is an industrial-grade quadcopter platform released in 2020 for mapping,
+  inspection, and public safety missions. It supports up to three simultaneous payloads on dual downward
+  and single upward gimbal mounts and uses DJI's OcuSync Enterprise transmission system with triple-channel
+  redundancy. It features six-directional obstacle sensing, hot-swappable dual TB60 batteries, and an
+  IP45 ingress rating.
+length_mm: 810.0
+width_mm: 670.0
+height_mm: 430.0
+diagonal_mm: 895.0
+weight_g: 3600.0
+mtow_g: 9000.0
+max_speed_kmh: 82.8
+range_km: 15.0
+endurance_min: 55.0
+max_altitude_m: 5000.0
+max_payload_g: 930.0
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: OcuSync Enterprise (OcuSync 3.0)
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Large grey industrial quadcopter with thick foldable arms and an inverted-propeller
+  design that elevates the fuselage above the rotor plane. Distinctive forward FPV camera and an array
+  of dual-vision and ToF obstacle sensors on all six sides. Single or dual gimbal payloads mount beneath
+  the nose, with an additional upward gimbal mount on top; retractable-style fixed landing gear straddles
+  the body.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,length_mm,width_mm,height_mm,diagonal_mm,weight_g,mtow_g,max_payload_g,max_speed_kmh,endurance_min,max_altitude_m,range_km,control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://www.dji.com/support/product/matrice-300
+  retrieved_at: '2026-06-15'
+- field: model_name,description,max_payload_g,control_protocol
+  url_or_citation: https://enterprise.dji.com/product-workspace/specs
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country,category,airframe,description,visual_identifiers
+  url_or_citation: https://www.dji.com/mobile/matrice-300
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://enterprise-insights.dji.com/blog/matrice-300-top-9-features
+  retrieved_at: '2026-06-15'

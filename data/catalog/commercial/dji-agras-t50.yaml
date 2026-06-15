@@ -1,0 +1,63 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-agras-t50
+model_name: DJI Agras T50
+aliases:
+- Agras T50
+- T50
+manufacturer: DJI
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The DJI Agras T50 is a large agricultural spraying and spreading drone for crop protection
+  and broadcast applications. It uses a coaxial twin-rotor propulsion system with a split torque-resistant
+  structure, carrying a 40 kg (40 L) spray load or a 50 kg (75 L) spread load with a dual atomizing spraying
+  system. It is equipped with front and rear phased-array radar and a binocular vision system for terrain
+  following and obstacle avoidance.
+length_mm: 2800.0
+width_mm: 3085.0
+height_mm: 820.0
+diagonal_mm: 2200.0
+weight_g: 39900.0
+mtow_g: 103000.0
+max_speed_kmh: 36.0
+range_km: 2.0
+endurance_min: null
+max_altitude_m: 100.0
+max_payload_g: 50000.0
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O3 Agras Transmission
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+- QZSS
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Very large white folding agricultural multirotor in a coaxial octocopter layout (eight
+  rotors on four arms, twin coaxial rotors per arm) with 54-inch propellers; centrally mounted spray tank
+  with underslung spray booms and nozzles, plus an optional spreader hopper; front and rear phased-array
+  radar units and a forward binocular vision system.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: '*'
+  url_or_citation: https://ag.dji.com/t50/specs
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,diagonal_mm,weight_g,mtow_g,max_payload_g,control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://drdrone.ca/pages/dji-agras-t50-technical-specifcations
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,max_altitude_m,range_km
+  url_or_citation: https://ag.dji.com/t50/faq
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'

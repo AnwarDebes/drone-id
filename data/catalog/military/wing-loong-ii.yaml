@@ -1,0 +1,80 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: wing-loong-ii
+model_name: Wing Loong II
+aliases:
+- Wing Loong 2
+- Pterodactyl II
+- Yilong-2
+- Yilong II
+- GJ-2
+manufacturer: Chengdu Aircraft Industry Group
+manufacturer_country: CN
+category: military_strike
+airframe: fixed_wing
+description: The Wing Loong II is a Chinese medium-altitude long-endurance (MALE) armed reconnaissance
+  and strike unmanned aerial vehicle, broadly comparable in class to the General Atomics MQ-9 Reaper.
+  It carries an electro-optical/infrared sensor turret for surveillance and can be armed with precision-guided
+  munitions on underwing hardpoints. It is operated by the People's Liberation Army (as the GJ-2) and
+  has been widely exported.
+length_mm: 11000.0
+width_mm: 20500.0
+height_mm: 4100.0
+diagonal_mm: null
+weight_g: null
+mtow_g: 4200000.0
+max_speed_kmh: 370.0
+range_km: null
+endurance_min: 1920.0
+max_altitude_m: 9900.0
+max_payload_g: 480000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Beyond-visual-range remotely piloted MALE UAV. Reported to use a line-of-sight (LOS)
+  data link out to approximately 150 km from the ground control station, with satellite communications
+  (SATCOM) enabling beyond-line-of-sight (BLOS) control reported in excess of 1,000 km. Specific control/video
+  frequency bands are not publicly disclosed.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Large MALE airframe with a slender fuselage and long, high-aspect-ratio wings (approx.
+  20.5 m span). Distinctive V-tail with a ventral fin beneath the rear fuselage. Rear-mounted engine driving
+  a pusher propeller at the tail. Retractable tricycle landing gear. Prominent dorsal satellite-communications
+  antenna fairing (a rounded bulge on the top-front of the fuselage) is a key recognition feature. Chin-mounted
+  electro-optical/infrared sensor turret under the nose. Six underwing hardpoints (three under each wing).
+  Some later/export aircraft add wingtip winglets.
+reference_image_urls:
+- https://upload.wikimedia.org/wikipedia/commons/0/0d/Wing_Loong_II_side_view.jpg
+- https://upload.wikimedia.org/wikipedia/commons/4/48/Wing_Loong_II_fron_view.jpg
+data_confidence: partial
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,height_mm,mtow_g,max_speed_kmh,endurance_min,max_altitude_m,max_payload_g,gnss_support,description,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/CAIG_Wing_Loong_II
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_speed_kmh,endurance_min,aliases,manufacturer,control_protocol,visual_identifiers
+  url_or_citation: https://www.globalsecurity.org/military/world/china/wing-loong-2.htm
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,mtow_g,max_speed_kmh,endurance_min,max_altitude_m,max_payload_g,gnss_support,control_protocol,visual_identifiers
+  url_or_citation: https://www.armyrecognition.com/military-products/army/unmanned-systems/unmanned-aerial-vehicles/wing-loong-ii-2-uav-male-armed-drone-data-pictures-video-11906174
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,mtow_g,max_speed_kmh,endurance_min,max_altitude_m,max_payload_g
+  url_or_citation: https://www.nsin.us/wing-loong-ii/
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://en.wikipedia.org/wiki/CAIG_Wing_Loong_II
+  retrieved_at: '2026-06-15'
+- field: category,airframe
+  url_or_citation: https://en.wikipedia.org/wiki/CAIG_Wing_Loong_II
+  retrieved_at: '2026-06-15'
+- field: reference_image_urls
+  url_or_citation: https://commons.wikimedia.org/wiki/Category:Wing_Loong-2
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: No public regulatory or manufacturer source indicates the Wing Loong II implements
+    a civil Remote ID broadcast standard (e.g. FAA Part 89 / ASTM F3411 / EU ASD-STAN prEN 4709-002).
+    As a state-operated and export military UAV it is outside civil Remote ID regimes; set to false in
+    the absence of any cited capability.
+  retrieved_at: '2026-06-15'

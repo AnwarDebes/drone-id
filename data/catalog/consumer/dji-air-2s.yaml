@@ -1,0 +1,63 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-air-2s
+model_name: DJI Air 2S
+aliases:
+- Air 2S
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Air 2S is a foldable consumer camera quadcopter released in 2021. It carries a single
+  fixed gimbal camera built around a 1-inch CMOS sensor and uses DJI's O3 (OcuSync 3.0) transmission system.
+  It supports up to 5.4K video recording and four-directional obstacle sensing.
+length_mm: 183.0
+width_mm: 253.0
+height_mm: 77.0
+diagonal_mm: 302.0
+weight_g: 595.0
+mtow_g: null
+max_speed_kmh: 68.4
+range_km: 12.0
+endurance_min: 31.0
+max_altitude_m: 5000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: OcuSync 3.0 (O3)
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact grey foldable quadcopter with four folding arms. Single forward gimbal camera
+  with a relatively large 1-inch sensor housing. Forward-facing obstacle sensors flanking the camera and
+  a sensor pod on the nose; no telephoto secondary lens and no front LiDAR module.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,description,weight_g,length_mm,width_mm,height_mm,diagonal_mm,max_speed_kmh,endurance_min,max_altitude_m,range_km,control_freq_bands,video_freq_bands,control_protocol,gnss_support
+  url_or_citation: https://carmarthencameras.com/pages/expanded-specifications-dji-air-2s-fly-more-combo-drone
+  retrieved_at: '2026-06-15'
+- field: weight_g,max_speed_kmh,control_protocol,range_km
+  url_or_citation: https://www.dji.com/air-2s/specs
+  retrieved_at: '2026-06-15'
+- field: video_freq_bands,control_protocol,description
+  url_or_citation: https://droneflyingpro.com/dji-air-2s-ocusync-3/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en&documentType=artical&paperDocType=paper
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country,category,airframe
+  url_or_citation: https://www.dji.com/air-2s
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://www.heliguy.com/blogs/posts/dji-air-3s-vs-dji-air-3-vs-dji-air-2s/
+  retrieved_at: '2026-06-15'

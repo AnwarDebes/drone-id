@@ -1,0 +1,54 @@
+[project]
+name = "drone-id"
+version = "0.1.0"
+description = "Reference catalog and identification API for drone models. Identifies what a drone is, not whose it is."
+authors = [{ name = "Anwar Debes", email = "148064413+AnwarDebes@users.noreply.github.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.27",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "aiosqlite>=0.19",
+    "alembic>=1.13",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.1",
+    "pyyaml>=6.0",
+    "httpx>=0.26",
+]
+
+[project.optional-dependencies]
+# Semantic search. Heavy (pulls a transformer model). The API runs without it;
+# /search/describe returns 503 until these are installed and Chroma is reachable.
+semantic = [
+    "chromadb>=0.4.22",
+    "sentence-transformers>=2.5",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "anyio>=4.2",
+    "ruff>=0.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/AnwarDebes/drone-id"
+Repository = "https://github.com/AnwarDebes/drone-id"
+Changelog = "https://github.com/AnwarDebes/drone-id/blob/main/CHANGELOG.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app", "app.routers", "ingestion", "ingestion.sources"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

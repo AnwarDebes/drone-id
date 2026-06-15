@@ -1,0 +1,59 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-neo
+model_name: DJI Neo
+aliases: []
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Neo is an ultra-light sub-150g quadcopter released in September 2024, marketed as
+  a palm-sized vlog and selfie drone. It can launch and land from the hand and be flown without a remote
+  controller using a smartphone, voice control, or AI subject tracking. It records up to 4K30fps video
+  and uses the O4 video transmission system.
+length_mm: 130.0
+width_mm: 157.0
+height_mm: 48.5
+diagonal_mm: null
+weight_g: 135.0
+mtow_g: null
+max_speed_kmh: 57.6
+range_km: 10.0
+endurance_min: 18.0
+max_altitude_m: 2000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: O4
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Tiny palm-sized quadcopter (130x157x48.5 mm, approx. 135 g) with fully enclosed top-and-side
+  propeller guards integrated into the airframe, three-bladed propellers, a small forward single-axis
+  gimbal camera, and indicator LEDs. One of the smallest DJI drones.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,category,airframe,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support
+  url_or_citation: https://www.dji.com/neo/specs
+  retrieved_at: '2026-06-15'
+- field: description,weight_g,airframe,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/DJI_Neo
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://en.wikipedia.org/wiki/DJI_Neo
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country
+  url_or_citation: https://en.wikipedia.org/wiki/DJI
+  retrieved_at: '2026-06-15'

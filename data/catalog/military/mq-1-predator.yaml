@@ -1,0 +1,70 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: mq-1-predator
+model_name: MQ-1 Predator
+aliases:
+- RQ-1 Predator
+- MQ-1B Predator
+- Predator A
+- General Atomics Predator
+manufacturer: General Atomics Aeronautical Systems
+manufacturer_country: US
+category: military_strike
+airframe: fixed_wing
+description: The MQ-1 Predator is a medium-altitude, long-endurance remotely piloted aircraft developed
+  by General Atomics Aeronautical Systems for the U.S. Air Force. Originally fielded as the unarmed RQ-1
+  reconnaissance platform, it was later armed with AGM-114 Hellfire missiles and redesignated MQ-1, becoming
+  an armed intelligence, surveillance, reconnaissance and strike aircraft. U.S. Air Force production ended
+  in 2011 and the type has since been retired from USAF service.
+length_mm: 8230.0
+width_mm: 14800.0
+height_mm: 2100.0
+diagonal_mm: null
+weight_g: 512559.0
+mtow_g: 1020128.0
+max_speed_kmh: 217.0
+range_km: 1250.0
+endurance_min: 1440.0
+max_altitude_m: 7620.0
+max_payload_g: null
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: C-band line-of-sight datalink for control plus Ku-band satellite (beyond-line-of-sight)
+  datalink; GPS-aided inertial navigation
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Slender high-aspect-ratio fixed-wing airframe with a bulbous sensor nose housing an
+  electro-optical/infrared turret, a distinctive downward-angled inverted-V tail, and a rear-mounted two-bladed
+  pusher propeller driven by a piston engine. A single ventral rudder sits beneath the propeller.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,category,airframe,description
+  url_or_citation: https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers
+  url_or_citation: https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104469/mq-1b-predator/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m
+  url_or_citation: https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_altitude_m,control_protocol
+  url_or_citation: https://www.designation-systems.net/dusrm/app2/q-1.html
+  retrieved_at: '2026-06-15'
+- field: control_protocol,video_freq_bands,control_freq_bands
+  url_or_citation: https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator
+  retrieved_at: '2026-06-15'
+- field: gnss_support
+  url_or_citation: https://www.designation-systems.net/dusrm/app2/q-1.html
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://www.designation-systems.net/dusrm/app2/q-1.html
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: Military aircraft operated by national armed forces; outside the scope of civil unmanned-aircraft
+    Remote ID regulations (e.g., FAA 14 CFR Part 89), which exempt aircraft of the U.S. armed forces.
+  retrieved_at: '2026-06-15'

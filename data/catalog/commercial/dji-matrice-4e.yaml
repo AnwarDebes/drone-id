@@ -1,0 +1,65 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-matrice-4e
+model_name: DJI Matrice 4E
+aliases:
+- M4E
+- Matrice 4 Enterprise
+- Matrice 4E
+manufacturer: DJI
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The DJI Matrice 4E is a compact enterprise quadcopter announced in late 2024 for surveying,
+  mapping, and inspection work. It integrates a three-camera system with a 20 MP 4/3-inch mechanical-shutter
+  wide camera plus medium-telephoto and telephoto sensors, an onboard RTK module, and DJI O4 Enterprise
+  transmission. It supports up to 25 km of video transmission and omnidirectional obstacle sensing in
+  a foldable airframe weighing about 1219 g.
+length_mm: 307.0
+width_mm: 387.5
+height_mm: 149.5
+diagonal_mm: 438.8
+weight_g: 1219.0
+mtow_g: 1420.0
+max_speed_kmh: 75.6
+range_km: 25.0
+endurance_min: 49.0
+max_altitude_m: 6000.0
+max_payload_g: 200.0
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: O4 Enterprise
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+- GLONASS
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact grey foldable enterprise quadcopter resembling a scaled-up Mavic platform.
+  Distinctive front-mounted triple-camera gimbal (one wide and two telephoto lenses) with a separate laser
+  rangefinder window. Omnidirectional fisheye obstacle sensors around the body and an integrated RTK antenna
+  on top of the fuselage.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,weight_g,mtow_g,length_mm,width_mm,height_mm,diagonal_mm,max_speed_kmh,endurance_min,max_altitude_m,range_km,control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://enterprise.dji.com/matrice-4-series/specs
+  retrieved_at: '2026-06-15'
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description,control_protocol
+  url_or_citation: https://enterprise.dji.com/matrice-4-series
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers,max_payload_g
+  url_or_citation: https://geonadir.com/matrice-4-enterprise/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'

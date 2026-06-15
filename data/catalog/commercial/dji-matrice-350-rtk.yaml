@@ -1,0 +1,64 @@
+# DJI Matrice 350 RTK. Commercial/enterprise multirotor platform.
+# manufacturer_country = CN. Operator attribution is out of scope.
+model_name: DJI Matrice 350 RTK
+aliases:
+  - M350 RTK
+  - Matrice 350 RTK
+manufacturer: DJI
+manufacturer_country: CN
+slug: dji-matrice-350-rtk
+category: commercial
+airframe: multirotor
+description: >-
+  The DJI Matrice 350 RTK is a foldable enterprise quadcopter platform for
+  mapping, inspection, public safety, energy and survey work. It offers RTK
+  centimeter positioning, an IP55 ingress rating, the DJI O3 Enterprise video
+  transmission system, and supports up to three simultaneously mounted gimbal
+  payloads, with a 55-minute maximum flight time and a 9.2 kg maximum takeoff weight.
+
+# physical
+length_mm: 810
+width_mm: 670
+height_mm: 430
+diagonal_mm: 895          # diagonal wheelbase
+weight_g: 6470            # with two TB65 batteries (3.77 kg without)
+mtow_g: 9200
+
+# performance
+max_speed_kmh: 82.8       # 23 m/s
+range_km: 20              # FCC max transmission distance (8 km CE/SRRC/MIC)
+endurance_min: 55
+max_altitude_m: 5000      # with standard 2110s props (up to 7000 m with high-altitude props)
+max_payload_g: 2700       # total across up to 3 payloads (960 g single-gimbal max)
+
+# comms
+control_freq_bands: ["2.4GHz", "5.2GHz", "5.8GHz"]
+video_freq_bands: ["2.4GHz", "5.2GHz", "5.8GHz"]
+control_protocol: DJI O3 Enterprise Transmission (OcuSync-based)
+gnss_support: ["GPS", "GLONASS", "GALILEO", "BEIDOU"]
+
+# detection signatures
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+acoustic_notes: >-
+  An optional 2112 High-Altitude Low-Noise propeller set is offered by DJI; no
+  quantitative noise (dB) figure is published on the official specs page.
+visual_identifiers: >-
+  Gray foldable quadcopter with retractable landing gear, dual downward gimbal
+  mounts plus an upward gimbal mount, a top-mounted FPV camera, and spherical
+  sensing modules for six-directional vision and infrared sensing. IP55 body with
+  two TB65 batteries seated at the rear.
+
+reference_image_urls: []
+
+data_confidence: verified
+sources:
+  - field: "length_mm, width_mm, height_mm, diagonal_mm, weight_g, mtow_g, max_speed_kmh, endurance_min, max_altitude_m, range_km, gnss_support, control_freq_bands, video_freq_bands, control_protocol, visual_identifiers"
+    url_or_citation: "https://enterprise.dji.com/matrice-350-rtk/specs"
+    retrieved_at: 2026-06-14
+  - field: "max_payload_g, description, control_protocol, acoustic_notes"
+    url_or_citation: "https://www.dji.com/media-center/announcements/djis-new-matrice-350-rtk-redefines-the-ultimate-tool-for-the-commercial-drone-industry"
+    retrieved_at: 2026-06-14
+  - field: "remote_id_supported, remote_id_standard"
+    url_or_citation: "https://support.dji.com/help/content?customId=en-us03400007747 (DJI FAA Remote ID Compliance FAQ; lists Matrice 350 RTK as ASTM F3411-22a-RID-B)"
+    retrieved_at: 2026-06-14

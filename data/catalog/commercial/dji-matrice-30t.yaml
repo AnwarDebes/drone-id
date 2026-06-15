@@ -1,0 +1,56 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-matrice-30t
+model_name: DJI Matrice 30T
+aliases:
+- M30T
+manufacturer: DJI
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The DJI Matrice 30T is a rugged foldable quadcopter designed for enterprise inspection, public
+  safety, and search and rescue missions. Its integrated gimbal carries a wide-angle camera, a zoom camera,
+  a 640x512 thermal camera, and a laser rangefinder. It is IP55 rated, uses O3 Enterprise plus 4G video
+  transmission, and supports the BS30 battery station for rapid deployment.
+length_mm: 470.0
+width_mm: 585.0
+height_mm: 215.0
+diagonal_mm: 668.0
+weight_g: 3770.0
+mtow_g: 4069.0
+max_speed_kmh: 82.8
+range_km: 15.0
+endurance_min: 41.0
+max_altitude_m: 7000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O3 Enterprise Transmission
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+- GLONASS
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Larger gray foldable quadcopter with a stout fuselage and forward-folding coaxial-style
+  arms; single-gimbal payload under the nose housing wide, zoom, and thermal cameras plus a laser rangefinder;
+  prominent obstacle-sensing arrays and an IP55-rated weather-sealed body with top beacon.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: '*'
+  url_or_citation: https://enterprise.dji.com/matrice-30/specs
+  retrieved_at: '2026-06-15'
+- field: '*'
+  url_or_citation: https://www.dji.com/support/product/matrice-30
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'

@@ -1,0 +1,63 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: freefly-alta-x
+model_name: Freefly Alta X
+aliases:
+- Alta X
+- Freefly Systems Alta X
+manufacturer: Freefly Systems
+manufacturer_country: US
+category: commercial
+airframe: multirotor
+description: The Freefly Alta X is a US-made heavy-lift quadcopter designed for professional cinematography,
+  industrial payloads, and mapping. It features a foldable airframe, ActiveBlade vibration-reduction propellers,
+  and a custom PX4-based flight controller. It can carry heavy gimbals and sensors while folding to roughly
+  half its size for transport.
+length_mm: 1415.0
+width_mm: 1415.0
+height_mm: 387.0
+diagonal_mm: 1415.0
+weight_g: 10860.0
+mtow_g: 34860.0
+max_speed_kmh: 95.0
+range_km: 20.0
+endurance_min: 50.0
+max_altitude_m: 5000.0
+max_payload_g: 15060.0
+control_freq_bands:
+- 2.4GHz
+- 900MHz
+video_freq_bands:
+- 2.4GHz
+control_protocol: Futaba, Spektrum, PX4-compatible SBUS and PPM; MAVLink
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: FAA Remote ID
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: null
+reference_image_urls: []
+data_confidence: partial
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,length_mm,width_mm,height_mm,diagonal_mm,weight_g,mtow_g,max_payload_g,gnss_support,control_protocol
+  url_or_citation: https://freeflysystems.com/alta-x/specs
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g
+  url_or_citation: https://freeflysystems.com/knowledge-base/what-is-the-maximum-lift-capacity-of-alta-x
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,endurance_min,description
+  url_or_citation: https://freeflysystems.com/alta-x
+  retrieved_at: '2026-06-15'
+- field: control_protocol,control_freq_bands,gnss_support
+  url_or_citation: https://www.manualslib.com/manual/1686113/Freefly-Alta-X.html
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard,control_freq_bands,video_freq_bands
+  url_or_citation: https://store.freeflysystems.com/products/alta-x
+  retrieved_at: '2026-06-15'
+- field: max_altitude_m,range_km
+  url_or_citation: https://dronecompare.org/freefly-alta-x-gen2/
+  retrieved_at: '2026-06-15'

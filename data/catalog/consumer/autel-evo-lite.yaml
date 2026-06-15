@@ -1,0 +1,62 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: autel-evo-lite
+model_name: Autel EVO Lite+
+aliases:
+- EVO Lite Plus
+- EVO Lite+
+- Autel EVO Lite Plus
+manufacturer: Autel Robotics
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The Autel EVO Lite+ is a compact foldable quadcopter featuring a 1-inch 20MP CMOS sensor
+  with an adjustable f/2.8-f/11 aperture. It is a consumer-oriented camera drone aimed at photographers
+  and hobbyists, offering up to 5.4K video and roughly 40 minutes of flight time. It is the higher-end
+  1-inch-sensor variant of Autel's EVO Lite series.
+length_mm: 427.0
+width_mm: 384.0
+height_mm: 95.0
+diagonal_mm: 368.0
+weight_g: 835.0
+mtow_g: null
+max_speed_kmh: 64.8
+range_km: 24.0
+endurance_min: 40.0
+max_altitude_m: 4000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: Autel SkyLink
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID (via firmware update)
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Small foldable quadcopter typically sold in Autel's bright orange (also offered in
+  grey/white); folding arms and a front-mounted gimbal camera; very compact folded size of 210x123x95
+  mm.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: length_mm,width_mm,height_mm,diagonal_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,gnss_support
+  url_or_citation: https://shop.autelrobotics.com/pages/evo-lite-series-specifications-aircraft
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands,control_protocol
+  url_or_citation: https://shop.autelrobotics.com/pages/evo-lite-series-specifications-remote-control-image-transmission
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://dronedj.com/2023/09/04/autel-drone-faa-remote-id/
+  retrieved_at: '2026-06-15'
+- field: model_name,manufacturer,manufacturer_country,category,airframe,description,visual_identifiers
+  url_or_citation: https://www.autelrobotics.com/productdetail/evo-lite-series-drones/
+  retrieved_at: '2026-06-15'

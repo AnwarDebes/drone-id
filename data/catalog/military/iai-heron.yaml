@@ -1,0 +1,71 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: iai-heron
+model_name: IAI Heron
+aliases:
+- Heron 1
+- Machatz-1
+- Machatz 1
+manufacturer: Israel Aerospace Industries
+manufacturer_country: IL
+category: military_isr
+airframe: fixed_wing
+description: The IAI Heron is a medium-altitude long-endurance (MALE) unmanned aerial vehicle developed
+  by the Malat division of Israel Aerospace Industries for intelligence, surveillance and reconnaissance
+  missions. It is a twin-boom, high-wing aircraft with a single rear-mounted pusher propeller and is designed
+  for long-duration, beyond-line-of-sight operations via satellite link. Derivative variants include the
+  Super Heron (Heron HF) and the larger turboprop Heron TP (Eitan); this entry covers the baseline Heron
+  1.
+length_mm: 8500.0
+width_mm: 16600.0
+height_mm: null
+diagonal_mm: null
+weight_g: null
+mtow_g: 1150000.0
+max_speed_kmh: 207.0
+range_km: 350.0
+endurance_min: 3120.0
+max_altitude_m: 10000.0
+max_payload_g: 250000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Beyond-line-of-sight command and control via satellite communications (SATCOM) link,
+  with line-of-sight datalink for closer-range operations and automatic take-off and landing capability.
+  Specific control and video radio-frequency bands are not publicly disclosed.
+gnss_support: []
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Distinctive twin-boom MALE airframe with a long, slender central fuselage, a high
+  straight wing, and a rear-mounted three-bladed pusher propeller between the booms. Bulbous nose radome
+  housing the SATCOM antenna, under-fuselage sensor turret, and fixed/retractable tricycle landing gear.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe
+  url_or_citation: https://en.wikipedia.org/wiki/IAI_Heron
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/IAI_Heron
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_payload_g,max_speed_kmh
+  url_or_citation: https://en.wikipedia.org/wiki/IAI_Heron
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_payload_g,max_speed_kmh,range_km,max_altitude_m
+  url_or_citation: https://www.airforce-technology.com/projects/heron-uav/
+  retrieved_at: '2026-06-15'
+- field: endurance_min,max_altitude_m
+  url_or_citation: https://www.globalsecurity.org/military/world/israel/heron.htm
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://www.airforce-technology.com/projects/heron-uav/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: Heron 1 is a state/military MALE UAV; civil Remote ID frameworks (FAA 14 CFR Part 89;
+    EU Delegated Regulation 2019/945) do not apply to military aircraft, and no manufacturer Remote ID
+    compliance is published.
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://www.globalsecurity.org/military/world/israel/heron.htm
+  retrieved_at: '2026-06-15'

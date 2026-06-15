@@ -1,0 +1,96 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: ch-4
+model_name: CH-4
+aliases:
+- Caihong-4
+- Cai Hong-4
+- Rainbow-4
+- Rainbow No.4
+- CH-4A
+- CH-4B
+manufacturer: China Academy of Aerospace Aerodynamics
+manufacturer_country: CN
+category: military_strike
+airframe: fixed_wing
+description: The CH-4 (Caihong-4 / Rainbow-4) is a Chinese medium-altitude long-endurance (MALE) reconnaissance
+  and strike unmanned aerial vehicle, roughly similar in size to the General Atomics MQ-1 Predator. It
+  is produced in a reconnaissance variant (CH-4A) and an armed reconnaissance/strike variant (CH-4B) that
+  carries precision-guided weapons on underwing pylons. The CH-4 has been one of China's most widely exported
+  armed UAVs.
+length_mm: 8500.0
+width_mm: 18000.0
+height_mm: null
+diagonal_mm: null
+weight_g: null
+mtow_g: 1330000.0
+max_speed_kmh: 435.0
+range_km: 3500.0
+endurance_min: 2280.0
+max_altitude_m: 8000.0
+max_payload_g: 345000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Beyond-visual-range remotely piloted MALE UAV controlled from a ground control station.
+  Uses a line-of-sight (LOS) data link reported to approximately 150 km, with satellite communications
+  (SATCOM) for beyond-line-of-sight operation reported in excess of 1,000 km (with figures of roughly
+  1,500-2,000 km cited for the CH-4B). Janes describes an encrypted, jam-resistant C-band (4-8 GHz) line-of-sight
+  data link for the CH-series. Specific control/video frequency channels beyond the C-band LOS reference
+  are not publicly disclosed.
+gnss_support: []
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: MALE airframe closely resembling the General Atomics MQ-1 Predator, with a slender
+  fuselage and long, straight, high-aspect-ratio wings (approx. 18 m span; airframe largely composite).
+  Inverted-V / outward-canted V-tail fins with NO ventral fin (distinguishing it from the MQ-9 Reaper).
+  Single rear-mounted engine driving a pusher propeller. Fixed (non-retracting) tricycle landing gear.
+  Chin-mounted retractable electro-optical/infrared sensor turret under the nose (FLIR, daylight zoom
+  camera, laser rangefinder/designator); optional belly-mounted synthetic-aperture radar. Underwing pylons
+  (reported as four, with provision for up to six stores on the CH-4B); visible weapons/pods distinguish
+  the armed CH-4B from the clean CH-4A.
+reference_image_urls:
+- https://upload.wikimedia.org/wikipedia/commons/a/a8/CH-4_at_Airshow_China_Zhuhai_2022.jpg
+- https://upload.wikimedia.org/wikipedia/commons/8/85/CH-4B_UAV_Indonesian_Air_Force_051024_1.jpg
+data_confidence: partial
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,mtow_g,max_speed_kmh,max_payload_g,description,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/CASC_Rainbow
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,range_km,endurance_min,max_altitude_m,max_payload_g,manufacturer
+  url_or_citation: https://www.airforce-technology.com/news/newschinas-new-rainbow-no4-uav-completes-maiden-flight-4360747/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,range_km,endurance_min,max_altitude_m,max_payload_g,visual_identifiers
+  url_or_citation: https://sinodefence.wordpress.com/2015/12/13/ch-4-uav/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,range_km,endurance_min,max_speed_kmh,max_payload_g,aliases,manufacturer,control_protocol,visual_identifiers
+  url_or_citation: https://www.globalsecurity.org/military/world/china/ch-4.htm
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g,endurance_min,notes
+  url_or_citation: 'Official CASC company brochure shown at Airshow China (Zhuhai) 2014, as reported by
+    Flight Global and Wikipedia: CH-4 series maximum take-off weight 1,260 kg (2,770 lb), payload capacity
+    115 kg, endurance up to 30 h. NOTE these official brochure figures CONFLICT with the higher secondary
+    figures used in the catalog body.'
+  retrieved_at: '2026-06-15'
+- field: control_protocol,endurance_min
+  url_or_citation: https://en.wikipedia.org/wiki/CASC_Rainbow
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://www.janes.com/osint-insights/defence-news/defence/feature-china-improves-rainbow-uav-capabilities
+  retrieved_at: '2026-06-15'
+- field: category,airframe
+  url_or_citation: https://en.wikipedia.org/wiki/CASC_Rainbow
+  retrieved_at: '2026-06-15'
+- field: reference_image_urls
+  url_or_citation: https://commons.wikimedia.org/wiki/File:CH-4_at_Airshow_China_Zhuhai_2022.jpg
+  retrieved_at: '2026-06-15'
+- field: reference_image_urls
+  url_or_citation: https://commons.wikimedia.org/wiki/File:CH-4B_UAV_Indonesian_Air_Force_051024_1.jpg
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: No public regulatory or manufacturer source indicates the CH-4 implements a civil Remote
+    ID broadcast standard (e.g. FAA Part 89 / ASTM F3411 / EU ASD-STAN prEN 4709-002). As a state-operated
+    and export military UAV it is outside civil Remote ID regimes; set to false in the absence of any
+    cited capability.
+  retrieved_at: '2026-06-15'

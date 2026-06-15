@@ -1,0 +1,61 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-agras-t40
+model_name: DJI Agras T40
+aliases:
+- Agras T40
+- T40
+manufacturer: DJI
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The DJI Agras T40 is a large agricultural spraying and spreading drone for crop protection
+  and fertilizer application. It uses a coaxial twin-rotor propulsion design with a 40 kg (40 L) spray
+  load or a 50 kg (70 L) spread load and a dual atomized spraying system. It carries front and rear phased-array
+  radar and binocular vision for terrain following and obstacle sensing.
+length_mm: 2800.0
+width_mm: 3150.0
+height_mm: 780.0
+diagonal_mm: 2184.0
+weight_g: 38000.0
+mtow_g: 101000.0
+max_speed_kmh: 36.0
+range_km: 2.0
+endurance_min: 18.0
+max_altitude_m: 100.0
+max_payload_g: 50000.0
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O3 Agras Transmission
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Very large white folding agricultural multirotor in a coaxial octocopter layout (eight
+  rotors on four arms, twin coaxial rotors per arm) with 54-inch propellers; centrally mounted spray tank
+  with underslung spray booms and nozzles, plus an optional spreader hopper; front and rear phased-array
+  radar domes and a forward binocular vision module.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: '*'
+  url_or_citation: https://www.dji.com/t40/specs
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,diagonal_mm,weight_g,mtow_g,max_payload_g,control_freq_bands,video_freq_bands,gnss_support,endurance_min
+  url_or_citation: https://drdrone.ca/pages/dji-agras-t40-technical-specifications
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,max_altitude_m,range_km
+  url_or_citation: https://www.dji.com/t40/faq
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'

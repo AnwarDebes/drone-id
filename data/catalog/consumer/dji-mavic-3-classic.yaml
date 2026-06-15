@@ -1,0 +1,55 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-mavic-3-classic
+model_name: DJI Mavic 3 Classic
+aliases:
+- Mavic 3 Classic
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Mavic 3 Classic is a foldable consumer quadcopter that shares the Mavic 3 flight
+  platform but carries only the 4/3 CMOS Hasselblad main camera, omitting the tele cameras of the Mavic
+  3 Pro. It uses DJI's O3+ transmission system and offers up to 46 minutes of flight time.
+length_mm: 347.5
+width_mm: 283.0
+height_mm: 107.7
+diagonal_mm: null
+weight_g: 895.0
+mtow_g: null
+max_speed_kmh: 75.6
+range_km: null
+endurance_min: 46.0
+max_altitude_m: 6000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O3+
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID (built-in; units manufactured after 2022-09-16 comply, earlier
+  units via free firmware update)
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Foldable grey quadcopter visually similar to the Mavic 3 series but with a single-lens
+  Hasselblad gimbal camera on the front (no secondary tele lenses). Compact folding airframe.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support,visual_identifiers
+  url_or_citation: https://www.dji.com/mavic-3-classic/specs (cross-checked at https://drdrone.com/pages/dji-mavic-3-classic-technical-specifications)
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://www.dji.com/newsroom/news/dji-top-drone-models-approved-faa-remote-id
+  retrieved_at: '2026-06-15'
+- field: diagonal_mm,mtow_g,range_km,max_payload_g,radar_cross_section_class,acoustic_notes
+  url_or_citation: Not published by DJI on the official Mavic 3 Classic spec page; value not available
+    from a credible source, set to null.
+  retrieved_at: '2026-06-15'

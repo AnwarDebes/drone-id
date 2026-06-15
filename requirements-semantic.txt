@@ -1,0 +1,4 @@
+# Optional semantic-search stack. Heavy: sentence-transformers pulls torch and a model.
+# A multilingual model is the default so non-English descriptions and queries embed well.
+chromadb>=0.4.22
+sentence-transformers>=2.5

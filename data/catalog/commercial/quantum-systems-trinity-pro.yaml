@@ -1,0 +1,60 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: quantum-systems-trinity-pro
+model_name: Quantum Systems Trinity Pro
+aliases:
+- Trinity Pro
+- QS Trinity Pro
+manufacturer: Quantum-Systems
+manufacturer_country: DE
+category: vtol
+airframe: hybrid_vtol
+description: The Quantum Systems Trinity Pro is a professional electric VTOL (eVTOL) fixed-wing mapping
+  and survey drone, the successor to the Trinity F90+. It combines vertical take-off and landing with
+  efficient fixed-wing cruise flight, achieving up to 90 minutes of endurance. It supports interchangeable
+  survey-grade RGB, oblique, multispectral and LiDAR payloads and uses the Quantum-Skynode autopilot.
+length_mm: null
+width_mm: 2394.0
+height_mm: null
+diagonal_mm: null
+weight_g: 4750.0
+mtow_g: 5750.0
+max_speed_kmh: 72.0
+range_km: 7.5
+endurance_min: 90.0
+max_altitude_m: 5500.0
+max_payload_g: 1000.0
+control_freq_bands:
+- 2.4GHz
+video_freq_bands: []
+control_protocol: 2.4 GHz command and control radio link
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Large fixed-wing eVTOL with a 2.39 m wingspan, distinctive long slender wing and twin
+  tail booms; uses dedicated vertical-lift rotors for take-off/landing plus a rear pusher propulsion motor
+  for cruise. Often supplied with an orange-and-grey colour scheme.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description
+  url_or_citation: https://quantum-systems.com/us/trinity-pro/
+  retrieved_at: '2026-06-15'
+- field: width_mm,mtow_g,max_payload_g,endurance_min,max_altitude_m,control_freq_bands,control_protocol,range_km
+  url_or_citation: https://hpdrones.pro/en/drones/trinity-pro/
+  retrieved_at: '2026-06-15'
+- field: weight_g,mtow_g,max_speed_kmh,max_altitude_m,gnss_support,remote_id_supported
+  url_or_citation: https://dronecompare.org/quantum-systems-trinity-pro/
+  retrieved_at: '2026-06-15'
+- field: endurance_min,max_altitude_m
+  url_or_citation: https://www.commercialuavnews.com/performing-advanced-aerial-mapping-with-quantum-systems-trinity-pro
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers,description
+  url_or_citation: https://measur.ca/products/trinity-pro
+  retrieved_at: '2026-06-15'

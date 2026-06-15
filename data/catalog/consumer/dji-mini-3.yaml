@@ -1,0 +1,54 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-mini-3
+model_name: DJI Mini 3
+aliases: []
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Mini 3 is a sub-250 g folding camera quadcopter positioned between the entry-level
+  Mini 2 SE and the Mini 3 Pro. It features a 1/1.3-inch sensor on a 3-axis gimbal that rotates to true
+  vertical for portrait-orientation video, plus DJI O2 video transmission and extended battery options.
+  It omits the forward and downward obstacle-sensing and tracking features of the Pro variant.
+length_mm: 148.0
+width_mm: 90.0
+height_mm: 62.0
+diagonal_mm: null
+weight_g: 248.0
+mtow_g: null
+max_speed_kmh: 57.6
+range_km: 10.0
+endurance_min: 38.0
+max_altitude_m: 4000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O2
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Gray foldable quadcopter, takeoff weight 248 g, with a noticeably tall/upright gimbal
+  housing that allows the camera to rotate to a vertical (portrait) shooting position. No forward obstacle-avoidance
+  sensors on the nose. Folded dimensions 148x90x62 mm; larger airframe than the Mini 2 SE.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,category,airframe,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support,description,visual_identifiers
+  url_or_citation: https://www.dji.com/mini-3/specs
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: https://dronelife.com/2022/09/16/top-models-dji-drones-ready-for-remote-id/
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country
+  url_or_citation: https://en.wikipedia.org/wiki/DJI
+  retrieved_at: '2026-06-15'

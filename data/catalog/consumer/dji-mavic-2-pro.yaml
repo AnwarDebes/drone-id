@@ -1,0 +1,55 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-mavic-2-pro
+model_name: DJI Mavic 2 Pro
+aliases:
+- Mavic 2 Pro
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Mavic 2 Pro is a foldable consumer quadcopter released in 2018, featuring a Hasselblad-branded
+  camera with a 1-inch CMOS sensor on a 3-axis gimbal. It uses DJI's OcuSync 2.0 transmission system and
+  folds into a compact form for portability.
+length_mm: 322.0
+width_mm: 242.0
+height_mm: 84.0
+diagonal_mm: 354.0
+weight_g: 907.0
+mtow_g: null
+max_speed_kmh: 72.0
+range_km: null
+endurance_min: 31.0
+max_altitude_m: 6000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI OcuSync 2.0
+gnss_support:
+- GPS
+- GLONASS
+remote_id_supported: true
+remote_id_standard: FAA Remote ID broadcast added via firmware v01.00.0797 (DJI GO 4 v4.3.60) released
+  Nov 2023
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Foldable dark grey quadcopter with a rounded body and a single gimbal camera (Hasselblad
+  1-inch sensor) mounted at the front. Larger, thicker arms than the Mavic 3 series; folds flat to a slim
+  rectangular shape.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description,length_mm,width_mm,height_mm,diagonal_mm,weight_g,max_speed_kmh,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support,visual_identifiers
+  url_or_citation: https://www.dji.com/mavic-2/info
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://dronedj.com/2023/11/26/mavic-2-drone-remote-id/
+  retrieved_at: '2026-06-15'
+- field: mtow_g,range_km,max_payload_g,radar_cross_section_class,acoustic_notes
+  url_or_citation: Not published by DJI on the official Mavic 2 info page (https://www.dji.com/mavic-2/info);
+    value not available from a credible source, set to null.
+  retrieved_at: '2026-06-15'

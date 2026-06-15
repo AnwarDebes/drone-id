@@ -1,0 +1,62 @@
+# Parrot ANAFI USA. Commercial / government-grade multirotor.
+# manufacturer_country = FR: Parrot is a French company (Paris HQ). The GOV/MIL
+# variants are assembled in the USA and are on the US DoD Blue UAS list, but that
+# is an assembly/market fact, not a change of the producing company's country.
+# A good example of country-of-manufacture nuance, and still NOT operator attribution.
+model_name: Parrot ANAFI USA
+aliases:
+  - ANAFI USA
+manufacturer: Parrot
+manufacturer_country: FR
+slug: parrot-anafi-usa
+category: commercial
+airframe: multirotor
+description: >-
+  The Parrot ANAFI USA is a compact foldable commercial/government-grade
+  quadcopter weighing about 500 g. It carries a dual-sensor gimbal with a 32x
+  zoom electro-optical camera and a FLIR Boson thermal imager (320x256 px), and
+  emphasizes secure data handling with AES-XTS 512-bit SD-card encryption. Its
+  GOV and MIL versions are listed as Blue UAS approved by the US Defense
+  Innovation Unit.
+
+# physical
+length_mm: 252        # folded
+width_mm: 104         # folded
+height_mm: 84         # folded
+weight_g: 500
+mtow_g: 644
+
+# performance
+max_speed_kmh: 52.92  # 14.7 m/s
+range_km: 4           # max transmission range (Skycontroller 3, unobstructed); not on official spec page
+endurance_min: 32
+max_altitude_m: 5000  # service ceiling
+
+# comms
+control_freq_bands: ["2.4GHz", "5.2GHz", "5.8GHz"]   # 2.4 GHz + UNII-1 (5.2) + UNII-3 (5.8)
+video_freq_bands: ["2.4GHz", "5.2GHz", "5.8GHz"]
+control_protocol: Wi-Fi 802.11 a/b/g/n
+gnss_support: ["GPS", "GLONASS", "GALILEO"]
+
+# detection signatures
+remote_id_supported: true
+remote_id_standard: ASTM F3586-22 (FAA-accepted means of compliance, 14 CFR Part 89)
+acoustic_notes: Sound power level 84 dB at 1 m (per official Parrot specifications).
+visual_identifiers: >-
+  Compact foldable quadcopter with folding arms and a dual-sensor gimbal carrying
+  an electro-optical camera and a FLIR Boson thermal camera; IP53 body. Folded
+  252x104x84 mm; unfolded about 282x373x82 mm.
+
+reference_image_urls: []
+
+data_confidence: verified
+sources:
+  - field: "length_mm, width_mm, height_mm, weight_g, mtow_g, max_speed_kmh, endurance_min, max_altitude_m, control_protocol, control_freq_bands, video_freq_bands, gnss_support, acoustic_notes, visual_identifiers, description"
+    url_or_citation: "https://www.parrot.com/en/drones/anafi-usa/technical-specifications"
+    retrieved_at: 2026-06-14
+  - field: "range_km"
+    url_or_citation: "https://help.coptrz.com/en/articles/168045-what-is-the-maximum-transmission-range-of-the-parrot-anafi-usa (dealer/partner help article; not on official spec page)"
+    retrieved_at: 2026-06-14
+  - field: "remote_id_supported, remote_id_standard"
+    url_or_citation: "https://www.parrot.com/en/drone-regulations/us ; corroborated by US Federal Register accepted means of compliance (ASTM F3586-22), https://www.federalregister.gov/documents/2022/08/11/2022-16997"
+    retrieved_at: 2026-06-14

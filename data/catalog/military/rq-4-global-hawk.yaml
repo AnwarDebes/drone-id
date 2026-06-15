@@ -1,0 +1,79 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: rq-4-global-hawk
+model_name: RQ-4 Global Hawk
+aliases:
+- RQ-4B Global Hawk
+- Global Hawk
+- Northrop Grumman Global Hawk
+manufacturer: Northrop Grumman
+manufacturer_country: US
+category: military_isr
+airframe: fixed_wing
+description: The RQ-4 Global Hawk is a high-altitude, long-endurance (HALE) remotely piloted aircraft
+  built by Northrop Grumman to provide all-weather, day-or-night intelligence, surveillance and reconnaissance
+  for the U.S. Air Force. It carries an integrated sensor suite (electro-optical/infrared imaging, synthetic-aperture
+  radar, and signals-intelligence payloads on multi-INT variants) and can loiter over a target area for
+  more than a day at altitudes above 18,000 m. The larger second-generation RQ-4B (fielded in configurations
+  such as Block 30 and Block 40) has an increased wingspan and payload capacity compared with the original
+  RQ-4A.
+length_mm: 14500.0
+width_mm: 39900.0
+height_mm: 4700.0
+diagonal_mm: null
+weight_g: 6781000.0
+mtow_g: 14628000.0
+max_speed_kmh: 629.0
+range_km: 22800.0
+endurance_min: 2040.0
+max_altitude_m: 18300.0
+max_payload_g: 1360000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Remotely piloted; X-band satellite communications (SATCOM) link to the mission control
+  element for beyond-line-of-sight command and control, plus a Common Data Link (CDL) line-of-sight link
+  for imagery downlink. Navigation uses an onboard inertial navigation system supplemented by GPS updates.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Very large high-altitude, long-endurance airframe with an extremely long, slender,
+  high-aspect-ratio wing and a distinctive bulbous, rounded nose (housing the SATCOM antenna). It has
+  a single dorsal turbofan engine mounted on top of the rear fuselage, a downward-canted V-tail, and a
+  conventional retractable tricycle landing gear. The pale grey, smooth fuselage and the whale-like nose
+  make it readily distinguishable from medium-altitude UAVs.
+reference_image_urls:
+- https://commons.wikimedia.org/wiki/File:RQ-4_Global_Hawk.jpg
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description
+  url_or_citation: https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
+  retrieved_at: '2026-06-15'
+- field: description,endurance_min,visual_identifiers
+  url_or_citation: https://www.northropgrumman.com/what-we-do/air/global-hawk
+  retrieved_at: '2026-06-15'
+- field: description,width_mm,length_mm,max_altitude_m,endurance_min,max_speed_kmh
+  url_or_citation: https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104516/rq-4-global-hawk/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,max_payload_g
+  url_or_citation: https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
+  retrieved_at: '2026-06-15'
+- field: width_mm,length_mm,max_speed_kmh,range_km
+  url_or_citation: https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=40
+  retrieved_at: '2026-06-15'
+- field: control_protocol,gnss_support
+  url_or_citation: https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands
+  url_or_citation: https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
+  retrieved_at: '2026-06-15'
+- field: reference_image_urls,visual_identifiers
+  url_or_citation: https://commons.wikimedia.org/wiki/File:RQ-4_Global_Hawk.jpg
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: U.S. armed-forces aircraft are public aircraft outside the scope of civil unmanned-aircraft
+    Remote ID regulation (FAA 14 CFR Part 89), which applies to unmanned aircraft required to be registered
+    under 14 CFR part 47 or 48; see FAA Remote Identification of Unmanned Aircraft final rule, https://www.faa.gov/sites/faa.gov/files/2021-08/RemoteID_Final_Rule.pdf
+  retrieved_at: '2026-06-15'

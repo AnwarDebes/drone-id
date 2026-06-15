@@ -1,0 +1,75 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: scaneagle
+model_name: ScanEagle
+aliases:
+- Boeing Insitu ScanEagle
+- Insitu ScanEagle
+- MQ-27 ScanEagle
+- MQ-27A
+manufacturer: Insitu
+manufacturer_country: US
+category: military_isr
+airframe: fixed_wing
+description: The ScanEagle is a small, long-endurance fixed-wing unmanned aircraft developed by Insitu
+  (a Boeing subsidiary) for intelligence, surveillance and reconnaissance. It is launched from a pneumatic
+  catapult and recovered by the Skyhook system, requiring no runway, which lets it operate from forward
+  sites, vehicles and small ships. It carries a nose-mounted electro-optical/infrared sensor turret and
+  is widely used for maritime and land surveillance.
+length_mm: 1710.0
+width_mm: 3110.0
+height_mm: null
+diagonal_mm: null
+weight_g: null
+mtow_g: 28000.0
+max_speed_kmh: 148.0
+range_km: null
+endurance_min: 1080.0
+max_altitude_m: 5950.0
+max_payload_g: 8000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Remotely piloted via a line-of-sight radio datalink to a ground/ship control station
+  with a communications range of more than 100 km; a Proliferated Low-Earth-Orbit (PLEO) SATCOM option
+  is available for beyond-line-of-sight operation. Recovery uses differential-GPS guidance to the Skyhook.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Very small fixed-wing UAV with a slender cylindrical fuselage, straight high-aspect-ratio
+  wings without ailerons, and no horizontal tail or conventional landing gear. It has upturned wingtip
+  winglets (used to catch the Skyhook recovery line), a blended nose housing the sensor turret, and a
+  rear-mounted two-blade pusher propeller driven by a small piston engine. Its lack of landing gear and
+  catapult/Skyhook launch-and-recovery method are key identifiers.
+reference_image_urls:
+- https://commons.wikimedia.org/wiki/File:A_Scan_Eagle_unmanned_aerial_vehicle.jpg
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description
+  url_or_citation: https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle
+  retrieved_at: '2026-06-15'
+- field: description,length_mm,width_mm,mtow_g,max_payload_g,endurance_min,max_altitude_m,max_speed_kmh,control_protocol
+  url_or_citation: https://www.insitu.com/products/scaneagle
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_speed_kmh,endurance_min,max_altitude_m,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle
+  retrieved_at: '2026-06-15'
+- field: width_mm,max_altitude_m,visual_identifiers,control_protocol
+  url_or_citation: https://www.naval-technology.com/projects/scaneagle-uav/
+  retrieved_at: '2026-06-15'
+- field: gnss_support,control_protocol
+  url_or_citation: https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands
+  url_or_citation: https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle
+  retrieved_at: '2026-06-15'
+- field: reference_image_urls,visual_identifiers
+  url_or_citation: https://commons.wikimedia.org/wiki/File:A_Scan_Eagle_unmanned_aerial_vehicle.jpg
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: U.S. armed-forces aircraft are public aircraft outside the scope of civil unmanned-aircraft
+    Remote ID regulation (FAA 14 CFR Part 89), which applies to unmanned aircraft required to be registered
+    under 14 CFR part 47 or 48; see FAA Remote Identification of Unmanned Aircraft final rule, https://www.faa.gov/sites/faa.gov/files/2021-08/RemoteID_Final_Rule.pdf
+  retrieved_at: '2026-06-15'

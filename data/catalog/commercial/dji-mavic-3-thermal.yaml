@@ -1,0 +1,53 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-mavic-3-thermal
+model_name: DJI Mavic 3 Thermal
+aliases:
+- M3T
+- Mavic 3T
+manufacturer: DJI
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The DJI Mavic 3 Thermal is a compact foldable quadcopter for firefighting, search and rescue,
+  inspection, and night operations. Its gimbal combines a 640x512 radiometric thermal camera, a 48MP wide-angle
+  camera, and a tele zoom camera. It uses DJI O3 Enterprise video transmission and supports RTK positioning.
+length_mm: 347.5
+width_mm: 283.0
+height_mm: 107.7
+diagonal_mm: 380.1
+weight_g: 920.0
+mtow_g: 1050.0
+max_speed_kmh: 75.6
+range_km: 15.0
+endurance_min: 45.0
+max_altitude_m: 6000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI O3 Enterprise Transmission
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+- GLONASS
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact gray foldable quadcopter identical in body to the Mavic 3E, distinguished
+  by a triple-sensor gimbal carrying a small thermal lens, a wide-angle lens, and a tele lens; folding
+  arms with white propellers and a top-mounted beacon.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: '*'
+  url_or_citation: https://enterprise.dji.com/mavic-3-enterprise/specs
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'

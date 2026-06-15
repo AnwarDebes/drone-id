@@ -1,0 +1,62 @@
+# Bayraktar TB2. Medium-altitude long-endurance armed fixed-wing UAV.
+# manufacturer_country = TR (Baykar, Turkey). MANY nations operate the TB2; this
+# catalog records the producing country only and never the operator.
+# Military datalink details are not public, so comms bands are left empty (not guessed).
+model_name: Bayraktar TB2
+aliases:
+  - TB2
+  - Bayraktar Tactical Block 2
+manufacturer: Baykar
+manufacturer_country: TR
+slug: bayraktar-tb2
+category: military_strike
+airframe: fixed_wing
+description: >-
+  The Bayraktar TB2 is a medium-altitude long-endurance (MALE) fixed-wing UAV
+  used for armed strike and intelligence, surveillance and reconnaissance (ISR)
+  missions. It carries an electro-optical/infrared sensor turret with laser
+  designator plus up to about 150 kg of laser-guided munitions, and can loiter
+  for roughly 20 hours or more on an internal-combustion engine, with
+  triple-redundant avionics and autonomous taxi, take-off, cruise and landing.
+
+# physical (figures vary by production block; manufacturer values used)
+length_mm: 6500       # 6.5 m fuselage length
+width_mm: 12000       # 12 m wingspan
+height_mm: 2200       # 2.2 m
+mtow_g: 700000        # 700 kg (older blocks cited 630-650 kg)
+max_payload_g: 150000 # 150 kg
+
+# performance
+max_speed_kmh: 222    # 120 KTAS max; cruise ~130 km/h
+range_km: 300         # line-of-sight comms range (<300 km); SATCOM extends operating range
+endurance_min: 1200   # 20+ h; documented record ~27 h
+max_altitude_m: 6706  # 22,000 ft service ceiling (Baykar); Wikipedia table lists 25,000 ft
+
+# comms (military datalink; specific frequencies not publicly disclosed)
+control_protocol: >-
+  Line-of-sight (LOS) and beyond-line-of-sight (BLOS / SATCOM-capable) military
+  datalink; specific bands and frequencies not publicly disclosed.
+gnss_support: ["GPS"]
+
+# detection signatures
+remote_id_supported: false   # military UAV, outside civil Remote ID scope
+visual_identifiers: >-
+  Blended wing body with an inverted-V (V-tail) empennage and a two-bladed
+  variable-pitch propeller in pusher configuration at the rear of the fuselage.
+
+reference_image_urls: []
+
+data_confidence: verified
+sources:
+  - field: "length_mm, width_mm, height_mm, mtow_g, max_payload_g, max_altitude_m, endurance_min, control_protocol"
+    url_or_citation: "https://baykartech.com/en/uav/bayraktar-tb2/"
+    retrieved_at: 2026-06-14
+  - field: "max_speed_kmh, range_km, gnss_support, visual_identifiers"
+    url_or_citation: "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2 (cites primary avionics/manufacturer sources)"
+    retrieved_at: 2026-06-14
+  - field: "mtow_g, endurance_min (cross-check, older block 650 kg / 24 h)"
+    url_or_citation: "https://www.globalsecurity.org/military/world/europe/bayraktar-tb.htm"
+    retrieved_at: 2026-06-14
+  - field: "remote_id_supported"
+    url_or_citation: "Regulatory scope: military UAV, not a civil-registered small UAS subject to FAA Part 89 / ASTM F3411 broadcast Remote ID. No source indicates civil Remote ID broadcast support."
+    retrieved_at: 2026-06-14

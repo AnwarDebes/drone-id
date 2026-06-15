@@ -1,0 +1,72 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: elbit-systems-hermes-900
+model_name: Elbit Systems Hermes 900
+aliases:
+- Hermes 900
+- Hermes 900 Kochav
+- Kochav
+- Hermes 900 Starliner
+- Drishti-10 Starliner
+manufacturer: Elbit Systems
+manufacturer_country: IL
+category: military_isr
+airframe: fixed_wing
+description: The Elbit Systems Hermes 900 (Kochav, 'Star') is a medium-size, multi-payload, medium-altitude
+  long-endurance (MALE) unmanned aerial vehicle for intelligence, surveillance, reconnaissance and other
+  multi-mission roles. It is a high-wing aircraft with a V-tail and a single rear pusher propeller, building
+  on the earlier Hermes 450. Armed-capable variants are reported to carry precision-guided munitions on
+  wing hardpoints, and a civil/maritime Starliner variant also exists.
+length_mm: 8300.0
+width_mm: 15000.0
+height_mm: null
+diagonal_mm: null
+weight_g: null
+mtow_g: 1180000.0
+max_speed_kmh: 220.0
+range_km: 1000.0
+endurance_min: 2160.0
+max_altitude_m: 9144.0
+max_payload_g: 350000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Beyond-line-of-sight command and control via satellite communications (SATCOM), with
+  line-of-sight datalink and fully automatic take-off and landing. Specific control and video radio-frequency
+  bands are not publicly disclosed.
+gnss_support: []
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: MALE airframe with a high, long straight wing, a distinctive V-tail (butterfly tail),
+  and a single rear-mounted pusher propeller. Slender fuselage with a rounded nose, under-fuselage electro-optical
+  sensor turret, and tricycle landing gear.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe
+  url_or_citation: https://en.wikipedia.org/wiki/Elbit_Hermes_900
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/Elbit_Hermes_900
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g,endurance_min,max_altitude_m
+  url_or_citation: https://www.elbitsystems.com/autonomous/aerial/male-unmanned-aircraft-systems/hermes-900
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_payload_g,max_speed_kmh,endurance_min,max_altitude_m
+  url_or_citation: https://en.wikipedia.org/wiki/Elbit_Hermes_900
+  retrieved_at: '2026-06-15'
+- field: range_km,max_speed_kmh
+  url_or_citation: https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=1236
+  retrieved_at: '2026-06-15'
+- field: description
+  url_or_citation: https://drones.rusi.org/drone-inventory/
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://www.elbitsystems.com/autonomous/aerial/male-unmanned-aircraft-systems/hermes-900
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: Hermes 900 is a state/military MALE UAV; civil Remote ID frameworks (FAA 14 CFR Part
+    89; EU Delegated Regulation 2019/945) do not apply to military aircraft, and no manufacturer Remote
+    ID compliance is published.
+  retrieved_at: '2026-06-15'

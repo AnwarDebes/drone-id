@@ -1,0 +1,145 @@
+[
+  {
+    "model_name": "ZALA Lancet-3",
+    "aliases": ["Lancet-3", "Izdeliye 52", "Izdelie-52", "Item 52", "Product 52", "ZALA Lancet (Item 52)"],
+    "manufacturer": "ZALA Aero Group (Kalashnikov Concern)",
+    "manufacturer_country": "RU",
+    "category": "military_strike",
+    "airframe": "fixed_wing",
+    "description": "The ZALA Lancet-3 is a Russian loitering munition (one-way attack drone) widely reported in open-source defense analyses, developed by the ZALA Aero Group, a subsidiary of the Kalashnikov Concern (Rostec). It is a small electrically powered weapon built around a cylindrical fuselage with two sets of cruciform X-shaped wings, carrying an electro-optical/TV terminal guidance unit and a high-explosive, HE-fragmentation or shaped-charge warhead. Figures below are open-source intelligence estimates rather than manufacturer-published specifications.",
+    "length_mm": 1650,
+    "width_mm": 1000,
+    "height_mm": null,
+    "diagonal_mm": null,
+    "weight_g": 12000,
+    "mtow_g": 12000,
+    "max_speed_kmh": 110,
+    "range_km": 40,
+    "endurance_min": 40,
+    "max_altitude_m": 5000,
+    "max_payload_g": 3000,
+    "control_freq_bands": [],
+    "video_freq_bands": [],
+    "control_protocol": "Reported in open-source analyses to use an optical-electronic (electro-optical) and TV terminal guidance unit with a real-time video link to the operator, with first-stage guidance by GPS or operator-designated coordinates and pre-programming/autonomous flight capability. No specific control or video radio-frequency band is stated in cited credible sources.",
+    "gnss_support": null,
+    "remote_id_supported": false,
+    "remote_id_standard": null,
+    "radar_cross_section_class": null,
+    "acoustic_notes": "Powered by a rear-mounted electric motor driving a two-blade pusher propeller, which open-source reporting describes as producing a relatively low noise level compared with combustion-engine drones. No verified quantitative acoustic measurements appear in cited public sources.",
+    "visual_identifiers": "Distinctive loitering munition with a cylindrical fuselage and two pairs of X-shaped (cruciform) wings, one set mounted near the midpoint of the fuselage and a second set at the rear. Rear-mounted electric pusher propeller. Nose-mounted optical/TV seeker. The aerodynamic 'double-X' / dual cruciform-wing planform is its most recognizable identification feature.",
+    "reference_image_urls": [],
+    "sources": [
+      {
+        "field": "*",
+        "url_or_citation": "https://en.wikipedia.org/wiki/ZALA_Lancet",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,max_altitude_m,weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,control_protocol,acoustic_notes,visual_identifiers,category,airframe",
+        "url_or_citation": "GlobalSecurity.org, 'Izdelie-52 Lancet - Specifications' (https://www.globalsecurity.org/military/world/russia/lancet-specs.htm) and 'Izdelie-52 Lancet' (https://www.globalsecurity.org/military/world/russia/lancet.htm): Lancet-3 length ~1650 mm, wingspan ~1000 mm, MTOW 12 kg, warhead up to 3 kg, cruise 80-110 km/h with ~300 km/h terminal dive, range up to ~40-70 km, endurance ~40-60 min, ceiling ~5000 m, single electric pusher motor; height/diameter listed as not available (INA).",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "model_name,aliases,manufacturer,manufacturer_country,weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,visual_identifiers,acoustic_notes,control_protocol,category,airframe",
+        "url_or_citation": "https://www.army-technology.com/projects/lancet-loitering-munition-system-russia/",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,visual_identifiers,acoustic_notes,control_protocol",
+        "url_or_citation": "https://www.armyrecognition.com/military-products/army/unmanned-systems/unmanned-aerial-vehicles/lancet-3-loitering-munition-kamikaze-drone-russia-data-fact-sheet/",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,visual_identifiers,acoustic_notes,manufacturer",
+        "url_or_citation": "https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=2521",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "control_freq_bands,video_freq_bands,gnss_support,control_protocol",
+        "url_or_citation": "https://en.wikipedia.org/wiki/ZALA_Lancet (describes optical-electronic/TV terminal guidance with a video link and GPS/coordinate first-stage guidance; no command-link RF band or satellite-navigation constellation type specified in the cited sources)",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "remote_id_supported,remote_id_standard",
+        "url_or_citation": "Not subject to civil Remote ID broadcast standards (FAA 14 CFR Part 89 / EU Delegated Regulation 2019/945 & 2019/947 apply to civil/commercial UAS); this is a military loitering munition and does not implement civil Remote ID. No public source reports any Remote ID capability.",
+        "retrieved_at": "2026-06-15"
+      }
+    ],
+    "data_confidence": "partial",
+    "notes": "Kept at 'partial': there is no public manufacturer specification sheet, so all figures remain open-source intelligence estimates, even though they are now well-corroborated across reputable defense references (GlobalSecurity.org, Army Technology, ArmyRecognition, MilitaryFactory) and Wikipedia. Most-supported figures: MTOW ~12 kg; warhead/payload ~3 kg for the Lancet-3 variant (alternatives: shaped-charge/upgraded warheads cited up to ~5 kg); cruise/flight maximum 80-110 km/h (max_speed_kmh=110 reflects cruise maximum, NOT the ~300 km/h terminal dive speed reported by Wikipedia and GlobalSecurity); range ~40 km baseline (alternatives: 40-50 km, and up to ~70 km for upgraded/export Lancet-E); endurance ~40 min baseline (alternative: ~60 min for the upgraded variant per GlobalSecurity). Dimensions length ~1650 mm and wingspan ~1000 mm are now corroborated by GlobalSecurity's Lancet-3 specifications page and are consistent with Wikipedia's ~1.65 m length, so they are populated (previously null); however GlobalSecurity explicitly lists height and diameter as 'INA' (not available), and the dive-launch altitude of ~600-800 m is operational rather than a published airframe dimension, so height_mm and diagonal_mm remain null. Service ceiling max_altitude_m=5000 is reported by GlobalSecurity and corroborated by greydynamics/Army-side summaries (~5000 m). Radar cross-section is not published as a defined class (null). Propulsion is a rear electric pusher (confirmed by GlobalSecurity, ArmyRecognition and MilitaryFactory). Guidance is optical/TV terminal homing with a video link plus GPS/coordinate pre-programming; no command/video RF band is published, so the frequency-band arrays are empty."
+  },
+  {
+    "model_name": "Orlan-10",
+    "aliases": ["Orlan-10", "Орлан-10", "STC Orlan-10", "Orlan-10E"],
+    "manufacturer": "Special Technology Center (STC)",
+    "manufacturer_country": "RU",
+    "category": "military_isr",
+    "airframe": "fixed_wing",
+    "description": "The Orlan-10 is a small Russian reconnaissance and surveillance (ISR) unmanned aerial vehicle developed by the Special Technology Center (STC) of Saint Petersburg, widely reported in open-source defense analyses. It is a catapult-launched, parachute-recovered fixed-wing aircraft with a composite fuselage, a high/shoulder-mounted wing, and a nose-mounted piston engine, typically carrying electro-optical, infrared or signals-intelligence payloads. Figures below are open-source intelligence estimates rather than manufacturer-published specifications.",
+    "length_mm": 2000,
+    "width_mm": 3100,
+    "height_mm": null,
+    "diagonal_mm": null,
+    "weight_g": 12500,
+    "mtow_g": 16500,
+    "max_speed_kmh": 150,
+    "range_km": 120,
+    "endurance_min": 960,
+    "max_altitude_m": 5000,
+    "max_payload_g": 6000,
+    "control_freq_bands": [],
+    "video_freq_bands": [],
+    "control_protocol": "Operated via a radio command/datalink to a ground control station (with autonomous waypoint navigation also reported); open-source reporting has noted a control link operating around 930 MHz, though this is not a manufacturer-published figure and no formal band designation is given in credible sources. Imagery/telemetry are downlinked to the ground station, with a relay airframe used to extend reach.",
+    "gnss_support": ["GPS", "GLONASS"],
+    "remote_id_supported": false,
+    "remote_id_standard": null,
+    "radar_cross_section_class": null,
+    "acoustic_notes": "Powered by a small single-cylinder four-stroke piston engine (open-source teardowns identify Saito-made glow/gasoline units such as the FA-62B / FG-61TS class, on the order of ~0.71 kW, running on AI-95-grade fuel) driving a two-blade nose-mounted (tractor) propeller, producing a light-aircraft-like buzzing engine sound. No verified quantitative acoustic measurements appear in cited public sources.",
+    "visual_identifiers": "Small fixed-wing reconnaissance UAV with a high/shoulder-mounted straight wing (wingspan ~3.1 m), a slender composite fuselage (~2 m), and a single vertical fin with a low-mounted horizontal tailplane. Distinctive nose-mounted two-blade tractor propeller (engine in the nose). No landing gear: launched from a folding catapult and recovered by parachute.",
+    "reference_image_urls": [],
+    "sources": [
+      {
+        "field": "*",
+        "url_or_citation": "https://en.wikipedia.org/wiki/Orlan-10",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,max_payload_g,acoustic_notes,visual_identifiers,control_protocol,category,airframe",
+        "url_or_citation": "https://www.airforce-technology.com/projects/orlan-10-unmanned-aerial-vehicle-uav/ (wingspan 3.1 m, length 2.0 m, empty 12.5 kg, MTOW 16.5 kg, cruise 110 km/h, max 150 km/h, control/telemetry range 120-600 km, endurance ~18 h, ceiling 5 km, nose-mounted two-blade tractor propeller, catapult launch, parachute recovery, STC St Petersburg)",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "width_mm,weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,max_payload_g,acoustic_notes,visual_identifiers",
+        "url_or_citation": "GlobalSecurity.org, 'Orlan-10' (https://www.globalsecurity.org/military/world/russia/orlan-10.htm): wingspan 'more than 3 m', payload ~5 kg, ceiling up to ~5 km, control radius 120-600 km, gasoline engine on AI-95 fuel; gives a higher operating-weight figure (~14-18 kg) and a higher max speed (up to ~170 km/h), recorded here as alternatives.",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "weight_g,mtow_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,acoustic_notes,visual_identifiers",
+        "url_or_citation": "https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=1877",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,gnss_support,manufacturer,manufacturer_country,acoustic_notes",
+        "url_or_citation": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "gnss_support,acoustic_notes",
+        "url_or_citation": "RUSI, 'The Orlan Complex: Tracking the Supply Chains of Russia's Most Successful UAV' (https://static.rusi.org/SR-Orlan-complex-web-final.pdf): documents the Orlan-10 navigation module built on u-blox GNSS receivers (LEA-6N, later NEO-M8 class) supporting GPS/GLONASS (also QZSS/BeiDou/Galileo-capable) paired with a Russian MNP-M7, and a Saito-class piston engine; component teardowns corroborated by InformNapalm and the Kyiv School of Economics 'Foreign Components in Russian Military Drones' report.",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "control_protocol,control_freq_bands,video_freq_bands",
+        "url_or_citation": "https://www.armadainternational.com/2022/09/russian-drone-operations/ (reports Orlan-10 control link around 930 MHz; no formal frequency-band designation published, so band arrays left empty)",
+        "retrieved_at": "2026-06-15"
+      },
+      {
+        "field": "remote_id_supported,remote_id_standard",
+        "url_or_citation": "Not subject to civil Remote ID broadcast standards (FAA 14 CFR Part 89 / EU Delegated Regulation 2019/945 & 2019/947 apply to civil/commercial UAS); this is a military reconnaissance UAV and does not implement civil Remote ID. No public source reports any Remote ID capability.",
+        "retrieved_at": "2026-06-15"
+      }
+    ],
+    "data_confidence": "partial",
+    "notes": "Kept at 'partial': no public manufacturer specification sheet exists, so figures remain open-source intelligence estimates, though they are well-corroborated across Airforce Technology, MilitaryFactory, GlobalSecurity, RUSI and Wikipedia. Most-supported figures: wingspan ~3.1 m (Airforce Technology; Wikipedia ~3.1 m). Note a Janes news item quotes a 2.5 m wingspan and 14 kg MTOW and GlobalSecurity says 'more than 3 m' wingspan with an ~14-18 kg operating weight; these are recorded as alternatives but the 3.1 m figure is the most widely supported, so width_mm=3100. Fuselage length ~2.0 m (some sources ~1.8 m). Empty weight ~12.5 kg. MTOW is reported as 16.5 kg (Airforce Technology), 15 kg (Wikipedia/MilitaryFactory) and ~14-18 kg (Janes/GlobalSecurity); 16,500 g retained as the most-cited value. Payload ~5-6 kg; 6,000 g used (GlobalSecurity/MilitaryFactory cite ~5 kg as an alternative). Cruise ~110 km/h and maximum ~150 km/h (GlobalSecurity's up to ~170 km/h recorded as an alternative). Endurance most commonly ~16 h (960 min) with some sources up to ~18 h; 960 min retained. Range/control radius ~110-120 km (combat/control link), with a relay/ferry range of ~600 km when a second airframe relays data; range_km reflects the ~120 km control radius. Service ceiling ~5000 m. Propeller is a nose-mounted (tractor) two-blade unit (confirmed by Airforce Technology, MilitaryFactory, GlobalSecurity); the catalog's loitering-munition sibling Lancet-3 instead uses a rear pusher. GPS/GLONASS navigation is well documented: the RUSI Orlan-complex report and component teardowns (InformNapalm, Kyiv School of Economics) identify u-blox receivers (LEA-6N, later NEO-M8) supporting GPS/GLONASS (and QZSS/BeiDou/Galileo) paired with a Russian MNP-M7; gnss_support kept as GPS+GLONASS. Height and diagonal are not reported in credible public sources (null). Radar cross-section is not published as a defined class (null); sources note the composite airframe reduces radar signature but give no class."
+  }
+]

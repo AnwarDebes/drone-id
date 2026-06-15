@@ -1,0 +1,48 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: yuneec-h520e
+model_name: Yuneec H520E
+aliases:
+- Yuneec H520E
+- H520E
+manufacturer: Yuneec
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The Yuneec H520E is a commercial hexacopter built for inspection, mapping, surveying and
+  public-safety work. It uses the ST16S ground station for control and supports interchangeable payload
+  cameras. The airframe has retractable landing gear for unobstructed 360-degree camera coverage.
+length_mm: 551.0
+width_mm: 482.0
+height_mm: 309.0
+diagonal_mm: 520.0
+weight_g: 1860.0
+mtow_g: null
+max_speed_kmh: 48.6
+range_km: 7.0
+endurance_min: 30.0
+max_altitude_m: 500.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+video_freq_bands:
+- 2.4GHz
+control_protocol: Yuneec ST16S ground station, 2.4 GHz (16 channels)
+gnss_support:
+- GPS
+- GLONASS
+remote_id_supported: null
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Six-rotor (hexacopter) airframe with retractable landing gear and a downward-mounted
+  interchangeable gimbal camera; white body.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,description,length_mm,width_mm,height_mm,diagonal_mm,weight_g,max_speed_kmh,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,range_km,gnss_support,visual_identifiers
+  url_or_citation: https://us.yuneec.com/h520-series/info/
+  retrieved_at: '2026-06-15'
+- field: gnss_support,manufacturer_country
+  url_or_citation: https://www.manualslib.com/manual/1898055/Yuneec-H520e.html
+  retrieved_at: '2026-06-15'

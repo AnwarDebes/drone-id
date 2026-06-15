@@ -1,0 +1,59 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-flip
+model_name: DJI Flip
+aliases: []
+manufacturer: DJI
+manufacturer_country: CN
+category: consumer
+airframe: multirotor
+description: The DJI Flip is a sub-250g compact vlog camera drone released in January 2025, notable as
+  DJI's first drone with downward-folding full-coverage propeller guards. It pairs a 1/1.3-inch CMOS camera
+  (48MP photos, 4K video) with the O4 video transmission system and LiDAR-based forward obstacle sensing.
+  It supports hand launch and automated QuickShot subject-tracking modes.
+length_mm: 233.0
+width_mm: 280.0
+height_mm: 79.0
+diagonal_mm: null
+weight_g: 249.0
+mtow_g: null
+max_speed_kmh: 43.2
+range_km: 13.0
+endurance_min: 31.0
+max_altitude_m: 3000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: O4
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: ASTM F3411-22a-RID-B
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact foldable quadcopter with distinctive large round full-coverage propeller guards
+  that fold downward; unfolded 233x280x79 mm, folded 136x62x165 mm; weighs under 249 g. Front-mounted
+  gimbal camera and a small forward-facing LiDAR sensor for obstacle sensing.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,category,airframe,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support
+  url_or_citation: https://www.dji.com/flip/specs
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers
+  url_or_citation: https://dronelife.com/2025/01/14/dji-launches-dji-flip-a-compact-vlog-camera-drone-for-safe-and-stunning-aerial-photography/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country
+  url_or_citation: https://en.wikipedia.org/wiki/DJI
+  retrieved_at: '2026-06-15'

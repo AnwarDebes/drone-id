@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# virtualenvs
+.venv/
+venv/
+env/
+
+# local data stores
+*.db
+*.sqlite
+*.sqlite3
+chroma_data/
+.chroma/
+
+# env / secrets
+.env
+.env.local
+
+# tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# notebooks
+.ipynb_checkpoints/
+
+# frontend (Next.js is a later phase)
+node_modules/
+.next/
+
+# editors / os
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,81 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: zala-lancet-3
+model_name: ZALA Lancet-3
+aliases:
+- Lancet-3
+- Izdeliye 52
+- Izdelie-52
+- Item 52
+- Product 52
+- ZALA Lancet (Item 52)
+manufacturer: ZALA Aero Group
+manufacturer_country: RU
+category: military_strike
+airframe: fixed_wing
+description: The ZALA Lancet-3 is a Russian loitering munition (one-way attack drone) widely reported
+  in open-source defense analyses, developed by the ZALA Aero Group, a subsidiary of the Kalashnikov Concern
+  (Rostec). It is a small electrically powered weapon built around a cylindrical fuselage with two sets
+  of cruciform X-shaped wings, carrying an electro-optical/TV terminal guidance unit and a high-explosive,
+  HE-fragmentation or shaped-charge warhead. Figures below are open-source intelligence estimates rather
+  than manufacturer-published specifications.
+length_mm: 1650.0
+width_mm: 1000.0
+height_mm: null
+diagonal_mm: null
+weight_g: 12000.0
+mtow_g: 12000.0
+max_speed_kmh: 110.0
+range_km: 40.0
+endurance_min: 40.0
+max_altitude_m: 5000.0
+max_payload_g: 3000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Reported in open-source analyses to use an optical-electronic (electro-optical) and
+  TV terminal guidance unit with a real-time video link to the operator, with first-stage guidance by
+  GPS or operator-designated coordinates and pre-programming/autonomous flight capability. No specific
+  control or video radio-frequency band is stated in cited credible sources.
+gnss_support: []
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: Powered by a rear-mounted electric motor driving a two-blade pusher propeller, which open-source
+  reporting describes as producing a relatively low noise level compared with combustion-engine drones.
+  No verified quantitative acoustic measurements appear in cited public sources.
+visual_identifiers: Distinctive loitering munition with a cylindrical fuselage and two pairs of X-shaped
+  (cruciform) wings, one set mounted near the midpoint of the fuselage and a second set at the rear. Rear-mounted
+  electric pusher propeller. Nose-mounted optical/TV seeker. The aerodynamic 'double-X' / dual cruciform-wing
+  planform is its most recognizable identification feature.
+reference_image_urls: []
+data_confidence: partial
+sources:
+- field: '*'
+  url_or_citation: https://en.wikipedia.org/wiki/ZALA_Lancet
+  retrieved_at: '2026-06-15'
+- field: model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,max_altitude_m,weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,control_protocol,acoustic_notes,visual_identifiers,category,airframe
+  url_or_citation: 'GlobalSecurity.org, ''Izdelie-52 Lancet - Specifications'' (https://www.globalsecurity.org/military/world/russia/lancet-specs.htm)
+    and ''Izdelie-52 Lancet'' (https://www.globalsecurity.org/military/world/russia/lancet.htm): Lancet-3
+    length ~1650 mm, wingspan ~1000 mm, MTOW 12 kg, warhead up to 3 kg, cruise 80-110 km/h with ~300 km/h
+    terminal dive, range up to ~40-70 km, endurance ~40-60 min, ceiling ~5000 m, single electric pusher
+    motor; height/diameter listed as not available (INA).'
+  retrieved_at: '2026-06-15'
+- field: model_name,aliases,manufacturer,manufacturer_country,weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,visual_identifiers,acoustic_notes,control_protocol,category,airframe
+  url_or_citation: https://www.army-technology.com/projects/lancet-loitering-munition-system-russia/
+  retrieved_at: '2026-06-15'
+- field: weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,endurance_min,visual_identifiers,acoustic_notes,control_protocol
+  url_or_citation: https://www.armyrecognition.com/military-products/army/unmanned-systems/unmanned-aerial-vehicles/lancet-3-loitering-munition-kamikaze-drone-russia-data-fact-sheet/
+  retrieved_at: '2026-06-15'
+- field: weight_g,mtow_g,max_payload_g,max_speed_kmh,range_km,visual_identifiers,acoustic_notes,manufacturer
+  url_or_citation: https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=2521
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands,gnss_support,control_protocol
+  url_or_citation: https://en.wikipedia.org/wiki/ZALA_Lancet (describes optical-electronic/TV terminal
+    guidance with a video link and GPS/coordinate first-stage guidance; no command-link RF band or satellite-navigation
+    constellation type specified in the cited sources)
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: Not subject to civil Remote ID broadcast standards (FAA 14 CFR Part 89 / EU Delegated
+    Regulation 2019/945 & 2019/947 apply to civil/commercial UAS); this is a military loitering munition
+    and does not implement civil Remote ID. No public source reports any Remote ID capability.
+  retrieved_at: '2026-06-15'

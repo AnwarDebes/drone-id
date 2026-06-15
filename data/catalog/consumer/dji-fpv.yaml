@@ -1,0 +1,62 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: dji-fpv
+model_name: DJI FPV
+aliases:
+- DJI FPV Drone
+- DJI FPV Combo
+manufacturer: DJI
+manufacturer_country: CN
+category: racing
+airframe: multirotor
+description: The DJI FPV is a first-person-view quadcopter introduced in 2021 that combines immersive
+  FPV goggles flight with DJI stabilization and safety features. It supports Normal, Sport, and Manual
+  flight modes and streams low-latency HD video to the DJI FPV Goggles V2. It is aimed at pilots who want
+  high-speed FPV flying with a ready-to-fly system.
+length_mm: 178.0
+width_mm: 232.0
+height_mm: 127.0
+diagonal_mm: 245.0
+weight_g: 795.0
+mtow_g: null
+max_speed_kmh: 140.0
+range_km: 16.8
+endurance_min: 20.0
+max_altitude_m: 6000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: DJI OcuSync 3.0 (O3)
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID (firmware V01.04.0000 or later)
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Aggressive, swept FPV airframe with an elongated nose and a streamlined, fixed-wing-like
+  fuselage profile rather than a typical boxy quad body. Front-mounted camera on a single-axis tilt gimbal,
+  prominent forward landing-gear legs, and large 5-inch propellers on outward-angled arms.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,length_mm,width_mm,height_mm,diagonal_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,gnss_support
+  url_or_citation: https://www.dji.com/support/product/dji-fpv
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,diagonal_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,gnss_support,control_freq_bands,video_freq_bands
+  url_or_citation: https://dronespec.dronedesk.io/dji-dji-fpv
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://www.droneblog.com/dji-ocusync-3-0/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://support.dji.com/help/content?customId=en-us03400007747&spaceId=34&re=US&lang=en
+  retrieved_at: '2026-06-15'
+- field: description,visual_identifiers,category
+  url_or_citation: https://dronedj.com/2024/05/02/list-dji-drone-remote-id/
+  retrieved_at: '2026-06-15'

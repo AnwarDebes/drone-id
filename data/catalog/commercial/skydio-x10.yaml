@@ -1,0 +1,65 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: skydio-x10
+model_name: Skydio X10
+aliases:
+- X10
+manufacturer: Skydio
+manufacturer_country: US
+category: commercial
+airframe: multirotor
+description: The Skydio X10 is a modular enterprise and public-safety quadcopter built around the NVIDIA
+  Jetson Orin GPU for advanced onboard AI and industry-leading autonomy, including 360-degree obstacle
+  avoidance via six 32MP navigation cameras and autonomous flight even in GPS-denied or high-EMI environments.
+  Its Skydio NightSense mode enables fully autonomous navigation in the dark. It carries a multi-sensor
+  payload (wide, narrow, telephoto, and Teledyne FLIR Boson+ thermal) and is designed and assembled in
+  the USA.
+length_mm: 790.0
+width_mm: 650.0
+height_mm: 145.0
+diagonal_mm: null
+weight_g: 2110.0
+mtow_g: 2490.0
+max_speed_kmh: 72.0
+range_km: 12.0
+endurance_min: 40.0
+max_altitude_m: 4572.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+- 900MHz
+- L-band
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+- 900MHz
+- L-band
+control_protocol: null
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+- BEIDOU
+remote_id_supported: true
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Backpack-foldable quadcopter with a low, flat fuselage and four arms; multi-camera
+  sensor head at the front including a 50MP wide camera with an integrated LED flashlight, plus narrow,
+  telephoto and FLIR Boson+ thermal lenses; six 32MP navigation cameras distributed around the body for
+  360-degree vision.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: '*'
+  url_or_citation: https://www.skydio.com/x10/technical-specs
+  retrieved_at: '2026-06-15'
+- field: model_name,description,length_mm,width_mm,height_mm,weight_g,mtow_g,max_speed_kmh,endurance_min,gnss_support,visual_identifiers
+  url_or_citation: https://pages.skydio.com/rs/784-TUF-591/images/X10_Data%20Sheet_Digital_10_09_2023.pdf
+  retrieved_at: '2026-06-15'
+- field: mtow_g,range_km,gnss_support,remote_id_supported,category
+  url_or_citation: https://www.skydio.com/x10/faqs
+  retrieved_at: '2026-06-15'

@@ -1,0 +1,65 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: autel-evo-max-4t
+model_name: Autel EVO Max 4T
+aliases:
+- EVO Max 4T
+- Autel EVO MAX 4T
+manufacturer: Autel Robotics
+manufacturer_country: CN
+category: commercial
+airframe: multirotor
+description: The Autel EVO Max 4T is an enterprise-grade foldable quadcopter carrying a multi-sensor payload
+  that combines wide-angle, zoom and thermal cameras plus a laser rangefinder. It features autonomous
+  obstacle avoidance, IP43 weather resistance and encrypted long-range transmission. It is aimed at public
+  safety, inspection, search-and-rescue and industrial operations.
+length_mm: 562.0
+width_mm: 649.0
+height_mm: 150.0
+diagonal_mm: 465.0
+weight_g: 1620.0
+mtow_g: 1999.0
+max_speed_kmh: 82.8
+range_km: 15.0
+endurance_min: 42.0
+max_altitude_m: 4000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.2GHz
+- 5.8GHz
+control_protocol: Autel SkyLink 3.0
+gnss_support:
+- GPS
+- GALILEO
+- BEIDOU
+- GLONASS
+remote_id_supported: true
+remote_id_standard: FAA Standard Remote ID (via firmware update)
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Large foldable enterprise quadcopter in Autel orange with prominent fold-out antenna
+  arms; carries a multi-sensor gimbal (wide, zoom and thermal lenses) at the nose; rated IP43 for weather
+  resistance.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: length_mm,width_mm,height_mm,diagonal_mm,mtow_g,max_speed_kmh,endurance_min,max_altitude_m,gnss_support
+  url_or_citation: https://shop.autelrobotics.com/pages/evo-max-4t-aircraft
+  retrieved_at: '2026-06-15'
+- field: weight_g,range_km,control_freq_bands,video_freq_bands
+  url_or_citation: https://shop.autelrobotics.com/pages/evo-max-4t-general-specifications
+  retrieved_at: '2026-06-15'
+- field: control_protocol,description
+  url_or_citation: https://www.autelpilot.com/blogs/drone-technology/what-is-the-autel-skylink-transmission
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://dronedj.com/2023/09/04/autel-drone-faa-remote-id/
+  retrieved_at: '2026-06-15'
+- field: model_name,manufacturer,manufacturer_country,category,airframe,visual_identifiers
+  url_or_citation: https://shop.autelrobotics.com/pages/evo-max-4t-general-specifications
+  retrieved_at: '2026-06-15'

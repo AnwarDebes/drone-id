@@ -1,0 +1,58 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: skydio-x2d
+model_name: Skydio X2D
+aliases:
+- X2D
+- Skydio X2 Defense
+- Skydio X2D Color
+manufacturer: Skydio
+manufacturer_country: US
+category: commercial
+airframe: multirotor
+description: The Skydio X2D is a ruggedized, foldable military and public-safety quadcopter built to exceed
+  the U.S. Army Short-Range Reconnaissance (SRR) requirements. It is powered by Skydio Autonomy Enterprise,
+  an onboard AI flight engine providing 360-degree obstacle avoidance, autonomous subject tracking, and
+  GPS-denied navigation using six onboard navigation cameras in a trinocular configuration. It is NDAA-compliant
+  and designed and assembled in the USA.
+length_mm: 660.0
+width_mm: 560.0
+height_mm: 200.0
+diagonal_mm: null
+weight_g: 1325.0
+mtow_g: null
+max_speed_kmh: 40.0
+range_km: 10.0
+endurance_min: 35.0
+max_altitude_m: 3658.0
+max_payload_g: null
+control_freq_bands:
+- 5.2GHz
+- 5.8GHz
+- L-band
+video_freq_bands:
+- 5.2GHz
+- 5.8GHz
+- L-band
+control_protocol: null
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Compact ruggedized foldable quadcopter in dark/grey livery with arms that fold against
+  the body; single forward sensor gimbal payload; six small navigation camera apertures arranged in trinocular
+  clusters on the top and bottom of the fuselage; strobing lights in visible and IR wavelengths.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,range_km,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,gnss_support,visual_identifiers
+  url_or_citation: https://pages.skydio.com/rs/784-TUF-591/images/skydio-x2d-color-datasheet.pdf
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands
+  url_or_citation: https://www.army-technology.com/projects/skydio-x2d-reconnaissance-drone/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: https://www.skydio.com/blog/skydio-drone-remote-id
+  retrieved_at: '2026-06-15'

@@ -1,0 +1,84 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: bayraktar-akinci
+model_name: Bayraktar Akinci
+aliases:
+- Akinci
+- Bayraktar Akıncı
+- Akıncı
+- Akinci UCAV
+- Raider
+manufacturer: Baykar
+manufacturer_country: TR
+category: military_strike
+airframe: fixed_wing
+description: The Bayraktar Akinci is a high-altitude long-endurance (HALE) unmanned combat aerial vehicle
+  (UCAV) developed by the Turkish company Baykar. It is a large twin-turboprop platform designed for combined
+  intelligence, surveillance and reconnaissance (ISR) and armed strike roles, carrying both sensors and
+  precision-guided munitions. It entered service with the Turkish Armed Forces on 29 August 2021.
+length_mm: 12300.0
+width_mm: 20000.0
+height_mm: 4100.0
+diagonal_mm: null
+weight_g: null
+mtow_g: 6000000.0
+max_speed_kmh: 444.0
+range_km: 6000.0
+endurance_min: 1440.0
+max_altitude_m: 12192.0
+max_payload_g: 1500000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Triple-redundant line-of-sight (LOS) radio command/control and video datalink (the manufacturer
+  states the platform uses triple bands for LOS control and video transmission) plus beyond-line-of-sight
+  (BLOS) control via satellite communication (SATCOM); specific frequency bands are not publicly disclosed.
+gnss_support: []
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Large twin-turboprop UCAV with a high-mounted straight wing of roughly 20 m span and
+  two wing-mounted tractor turboprop engines. Features a slender fuselage, a V-tail (butterfly) empennage,
+  retractable tricycle landing gear, and underwing hardpoints for external munitions; a chin-mounted electro-optical
+  sensor turret is typically fitted.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,description
+  url_or_citation: https://baykartech.com/en/uav/bayraktar-akinci/
+  retrieved_at: '2026-06-15'
+- field: category,airframe,description
+  url_or_citation: https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akinci
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm
+  url_or_citation: https://baykartech.com/en/uav/bayraktar-akinci/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm
+  url_or_citation: https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akinci
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g
+  url_or_citation: https://baykartech.com/en/uav/bayraktar-akinci/
+  retrieved_at: '2026-06-15'
+- field: mtow_g,max_payload_g
+  url_or_citation: https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akinci
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,range_km,endurance_min,max_altitude_m
+  url_or_citation: https://baykartech.com/en/uav/bayraktar-akinci/
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh,endurance_min,max_altitude_m
+  url_or_citation: https://www.airforce-technology.com/projects/bayraktar-akinci-unmanned-combat-aerial-vehicle-ucav/
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://baykartech.com/en/uav/bayraktar-akinci/
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://www.airforce-technology.com/projects/bayraktar-akinci-unmanned-combat-aerial-vehicle-ucav/
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akinci
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: Military UCAVs are state aircraft operated under military authority and are outside
+    the scope of civil drone Remote ID regulations (e.g. FAA 14 CFR Part 89, EU Regulation 2019/945);
+    no broadcast civil Remote ID is implemented.
+  retrieved_at: '2026-06-15'

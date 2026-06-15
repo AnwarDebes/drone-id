@@ -1,0 +1,68 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: aerovironment-rq-11b-raven
+model_name: AeroVironment RQ-11B Raven
+aliases:
+- RQ-11 Raven
+- RQ-11B
+- Raven B
+- AeroVironment Raven
+manufacturer: AeroVironment
+manufacturer_country: US
+category: military_isr
+airframe: fixed_wing
+description: The AeroVironment RQ-11B Raven is a small, backpackable, hand-launched fixed-wing unmanned
+  aircraft system used for close-range intelligence, surveillance and reconnaissance. It carries gimbaled
+  electro-optical and infrared sensors and streams real-time imagery to a portable ground control station.
+  The aircraft is recovered by an autonomous deep-stall landing and can be assembled by its operators
+  in a few minutes.
+length_mm: 914.0
+width_mm: 1372.0
+height_mm: null
+diagonal_mm: null
+weight_g: 1905.0
+mtow_g: null
+max_speed_kmh: 81.0
+range_km: 10.0
+endurance_min: 90.0
+max_altitude_m: 4500.0
+max_payload_g: null
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Line-of-sight radio link to a portable ground control station; upgraded systems use
+  AeroVironment's secure Digital Data Link (DDL). No public source states a specific RF band.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Very small straight-wing aircraft (about 1.4 m wingspan, 0.9 m long) thrown by hand
+  to launch, with a slim fuselage, a nose-mounted electric tractor propeller, a high straight wing and
+  a conventional tail. Distinctly tiny compared with the larger, bulbous-nosed Puma.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,description
+  url_or_citation: https://www.army.mil/article/137604/rq_11b_raven_small_unmanned_aircraft_systems_suas
+  retrieved_at: '2026-06-15'
+- field: width_mm,weight_g,endurance_min,range_km,gnss_support
+  url_or_citation: https://www.army.mil/article/137604/rq_11b_raven_small_unmanned_aircraft_systems_suas
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,weight_g,max_speed_kmh,range_km,endurance_min
+  url_or_citation: https://www.army-technology.com/projects/rq-11-raven/
+  retrieved_at: '2026-06-15'
+- field: max_altitude_m,control_protocol
+  url_or_citation: https://www.army-technology.com/projects/rq-11-raven/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,weight_g,description,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: 14 CFR Part 89 (FAA Remote Identification of Unmanned Aircraft); 89.501 excepts unmanned
+    aircraft of the U.S. Government from remote ID requirements, so this U.S. military ISR aircraft does
+    not carry FAA Remote ID. https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89
+  retrieved_at: '2026-06-15'

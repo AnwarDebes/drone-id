@@ -1,0 +1,57 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: skydio-2
+model_name: Skydio 2+
+aliases:
+- Skydio 2 Plus
+- Skydio 2+ Pro
+- Skydio 2+ Enterprise
+manufacturer: Skydio
+manufacturer_country: US
+category: consumer
+airframe: multirotor
+description: The Skydio 2+ is a compact autonomous quadcopter known for class-leading self-flying intelligence,
+  using six navigation cameras and an NVIDIA Tegra X2 processor running nine deep neural networks for
+  360-degree obstacle avoidance and autonomous subject tracking. It improves on the Skydio 2 with two
+  omnidirectional external antennas that extend range to 6 km and a longer 27-minute flight time. It is
+  designed and assembled in the USA.
+length_mm: 223.0
+width_mm: 273.0
+height_mm: 74.0
+diagonal_mm: null
+weight_g: 775.0
+mtow_g: null
+max_speed_kmh: 58.0
+range_km: 6.0
+endurance_min: 27.0
+max_altitude_m: 4572.0
+max_payload_g: null
+control_freq_bands:
+- 5.2GHz
+- 5.8GHz
+video_freq_bands:
+- 5.2GHz
+- 5.8GHz
+control_protocol: null
+gnss_support:
+- GPS
+- GLONASS
+remote_id_supported: null
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Small folding quadcopter with a distinctive blue body; six fisheye navigation camera
+  bubbles arranged around the top and bottom of the fuselage for 360-degree vision; front gimbal camera;
+  two omnidirectional external antennas; propeller set with two blue and two grey props.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description,weight_g,endurance_min,max_speed_kmh,range_km,max_altitude_m,control_freq_bands,video_freq_bands,gnss_support,visual_identifiers
+  url_or_citation: https://support.skydio.com/hc/en-us/articles/5338292379803-Comparing-Skydio-2-and-Skydio-2
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm
+  url_or_citation: https://www.dronezon.com/drone-reviews/skydio-2-review-of-features-and-specs/
+  retrieved_at: '2026-06-15'
+- field: endurance_min,max_speed_kmh,gnss_support
+  url_or_citation: https://support.skydio.com/hc/en-us/articles/360000597753
+  retrieved_at: '2026-06-15'

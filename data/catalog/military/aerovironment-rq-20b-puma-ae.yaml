@@ -1,0 +1,65 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: aerovironment-rq-20b-puma-ae
+model_name: AeroVironment RQ-20B Puma AE
+aliases:
+- RQ-20 Puma
+- RQ-20B
+- Puma AE
+- Puma AE Block 2
+- AeroVironment Puma
+manufacturer: AeroVironment
+manufacturer_country: US
+category: military_isr
+airframe: fixed_wing
+description: The AeroVironment RQ-20B Puma AE is a small, hand-launched, all-environment fixed-wing unmanned
+  aircraft system for day and night intelligence, surveillance and reconnaissance over land and water.
+  It carries a mechanically stabilized gimbaled electro-optical/infrared sensor payload and is fully waterproof,
+  allowing landing on land or water. The aircraft is recovered by an autonomous or manual deep-stall landing.
+length_mm: 1400.0
+width_mm: 2800.0
+height_mm: null
+diagonal_mm: null
+weight_g: 6300.0
+mtow_g: null
+max_speed_kmh: 83.0
+range_km: 15.0
+endurance_min: 180.0
+max_altitude_m: null
+max_payload_g: null
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Secure digital data link (AeroVironment Digital Data Link, DDL) carrying command/control
+  and real-time video to a ground control station. No public source states a specific RF band.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Larger hand-launched fixed-wing than the Raven (about 2.8 m wingspan, 1.4 m long)
+  with a long, deep, bulbous nose/fuselage that houses the under-nose gimbaled EO/IR camera ball, a high
+  straight wing, a nose-mounted electric tractor propeller and an inverted-V (V-tail) empennage.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,description,visual_identifiers
+  url_or_citation: https://designation-systems.net/dusrm/app2/q-20.html
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,weight_g,max_speed_kmh,endurance_min
+  url_or_citation: https://designation-systems.net/dusrm/app2/q-20.html
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,weight_g,max_speed_kmh,range_km,endurance_min
+  url_or_citation: https://www.naval-technology.com/projects/rq-20b-puma-ae-small-unmanned-aircraft-system-uas/
+  retrieved_at: '2026-06-15'
+- field: control_protocol,gnss_support,description
+  url_or_citation: https://www.naval-technology.com/projects/rq-20b-puma-ae-small-unmanned-aircraft-system-uas/
+  retrieved_at: '2026-06-15'
+- field: width_mm,length_mm,description,visual_identifiers
+  url_or_citation: https://www.avinc.com/uas/puma-ae
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: 14 CFR Part 89 (FAA Remote Identification of Unmanned Aircraft); 89.501 excepts unmanned
+    aircraft of the U.S. Government from remote ID requirements, so this U.S. military ISR aircraft does
+    not carry FAA Remote ID. https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89
+  retrieved_at: '2026-06-15'

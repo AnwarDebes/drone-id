@@ -1,0 +1,58 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: parrot-anafi-ai
+model_name: Parrot Anafi Ai
+aliases:
+- ANAFI Ai
+- Anafi AI
+manufacturer: Parrot
+manufacturer_country: FR
+category: commercial
+airframe: multirotor
+description: The Parrot Anafi Ai is a professional foldable quadcopter and the company's first 4G-connected
+  drone, designed for inspection, mapping and public-safety missions. It transmits 1080p video over a
+  cellular link with very low latency, and is also controllable over Wi-Fi using the Parrot Skycontroller
+  4. It carries a 48 MP sensor on a tilting gimbal and is IP53 dust- and rain-resistant.
+length_mm: 320.0
+width_mm: 440.0
+height_mm: 118.0
+diagonal_mm: null
+weight_g: 898.0
+mtow_g: null
+max_speed_kmh: 57.6
+range_km: null
+endurance_min: 32.0
+max_altitude_m: 5000.0
+max_payload_g: null
+control_freq_bands:
+- 2.4GHz
+- 5.8GHz
+video_freq_bands:
+- 2.4GHz
+- 5.8GHz
+control_protocol: Wi-Fi 802.11a/b/g/n (Skycontroller 4) and 4G/LTE cellular
+gnss_support:
+- GPS
+- GLONASS
+- GALILEO
+remote_id_supported: true
+remote_id_standard: EU Direct Remote ID (DRI); FAA-approved
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Folding quadcopter with an insect-like, fully tilting front gimbal/camera module and
+  4G cellular connectivity; grey body with foldable arms.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,manufacturer,description,length_mm,width_mm,height_mm,weight_g,max_speed_kmh,endurance_min,max_altitude_m,control_freq_bands,video_freq_bands,control_protocol,gnss_support
+  url_or_citation: https://www.parrot.com/en/drones/anafi-ai/technical-documentation/technical-specifications
+  retrieved_at: '2026-06-15'
+- field: control_protocol,video_freq_bands,range_km,remote_id_supported
+  url_or_citation: https://www.parrot.com/en/drones/anafi-ai/technical-documentation/connectivity
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: https://forum.developer.parrot.com/t/parrot-anafi-4k-direct-remote-id-usa-format/20653
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country,visual_identifiers
+  url_or_citation: https://www.thedronegirl.com/2021/07/12/4g-connected-drone-parrot-anafi/
+  retrieved_at: '2026-06-15'

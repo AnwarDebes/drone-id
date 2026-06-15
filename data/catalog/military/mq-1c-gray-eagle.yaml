@@ -1,0 +1,66 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: mq-1c-gray-eagle
+model_name: MQ-1C Gray Eagle
+aliases:
+- MQ-1C Sky Warrior
+- Sky Warrior
+- Warrior
+- ERMP
+- Extended-Range Multi-Purpose UAS
+manufacturer: General Atomics Aeronautical Systems
+manufacturer_country: US
+category: military_strike
+airframe: fixed_wing
+description: The MQ-1C Gray Eagle is a medium-altitude, long-endurance remotely piloted aircraft developed
+  by General Atomics Aeronautical Systems as a derivative of the MQ-1 Predator for the U.S. Army. It is
+  designed for persistent reconnaissance, surveillance and target acquisition and attack operations, carrying
+  electro-optical/infrared sensors, a synthetic-aperture radar and weapons. Compared with the Predator
+  it has a larger wing and a heavy-fuel (diesel) engine for greater payload, altitude and endurance.
+length_mm: 8530.0
+width_mm: 17000.0
+height_mm: 2100.0
+diagonal_mm: null
+weight_g: null
+mtow_g: 1633000.0
+max_speed_kmh: 309.0
+range_km: null
+endurance_min: 1500.0
+max_altitude_m: 8839.0
+max_payload_g: 261000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Tactical Common Data Link (TCDL) line-of-sight datalink plus over-the-horizon Ku-band
+  satellite (SATCOM) link; GPS-aided inertial navigation with automatic take-off and landing
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Predator-derived slender fixed-wing airframe with a noticeably larger wingspan, an
+  enlarged under-nose fairing/turret housing an electro-optical/infrared sensor and synthetic-aperture
+  radar, a downward-angled inverted-V tail, and a rear-mounted pusher propeller driven by a heavy-fuel
+  piston engine.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,category,airframe,description
+  url_or_citation: https://en.wikipedia.org/wiki/General_Atomics_MQ-1C_Gray_Eagle
+  retrieved_at: '2026-06-15'
+- field: description,length_mm,width_mm,mtow_g,max_payload_g,endurance_min,max_altitude_m,max_speed_kmh,control_protocol
+  url_or_citation: https://www.ga-asi.com/remotely-piloted-aircraft/gray-eagle
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,mtow_g,max_speed_kmh,endurance_min,max_altitude_m
+  url_or_citation: https://en.wikipedia.org/wiki/General_Atomics_MQ-1C_Gray_Eagle
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_altitude_m,max_speed_kmh,gnss_support,visual_identifiers,control_protocol
+  url_or_citation: https://www.designation-systems.net/dusrm/app2/q-1.html
+  retrieved_at: '2026-06-15'
+- field: video_freq_bands,control_freq_bands
+  url_or_citation: https://www.ga-asi.com/remotely-piloted-aircraft/gray-eagle
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: Military aircraft operated by national armed forces; outside the scope of civil unmanned-aircraft
+    Remote ID regulations (e.g., FAA 14 CFR Part 89), which exempt aircraft of the U.S. armed forces.
+  retrieved_at: '2026-06-15'

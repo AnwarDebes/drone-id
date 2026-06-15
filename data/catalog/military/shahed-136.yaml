@@ -1,0 +1,94 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: shahed-136
+model_name: Shahed-136
+aliases:
+- Geran-2
+- Shahed 136
+- HESA Shahed 136
+manufacturer: HESA
+manufacturer_country: IR
+category: military_strike
+airframe: fixed_wing
+description: The Shahed-136 is a delta-wing, pusher-propeller loitering munition (one-way attack drone)
+  widely documented in open-source defense analyses. It is a small composite-airframe weapon roughly 3.5
+  m long with a wingspan of roughly 2.5 m, in the ~200 kg launch-mass class. All figures below are open-source
+  intelligence estimates (drawn largely from captured-wreckage analysis and analyst assessment), not manufacturer-published
+  specifications.
+length_mm: 3500.0
+width_mm: 2500.0
+height_mm: null
+diagonal_mm: null
+weight_g: 200000.0
+mtow_g: 200000.0
+max_speed_kmh: 180.0
+range_km: 2000.0
+endurance_min: 690.0
+max_altitude_m: 1000.0
+max_payload_g: 50000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Preprogrammed flight; commercial-grade inertial navigation (INS) combined with satellite
+  navigation (GPS/GLONASS) per open-source analyses (e.g. RUSI, CSIS). Not a remotely-piloted video-link
+  system.
+gnss_support:
+- GPS
+- GLONASS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: Powered by a rear-mounted ~50 hp four-cylinder two-stroke piston engine driving a two-blade
+  pusher propeller. Open-source analyses (CSIS, RUSI) identify the engine as reverse-engineered from the
+  German Limbach L-550; the Iranian-produced unit is commonly designated Mado MD-550. Widely described
+  in reporting as producing a distinctive sustained buzzing/moped-like propeller sound. No verified quantitative
+  acoustic measurements appear in the cited public sources.
+visual_identifiers: Distinctive cropped delta-wing planform with a central fuselage blending into the
+  wings and a rear-mounted two-blade pusher propeller. Hinged trailing-edge control surfaces/elevons and
+  vertical stabilizing fins/rudders at the wingtips (extending both upward and downward, distinguishing
+  it from the smaller Shahed-131). Short nose cone housing the warhead; pitot tube on the nose. Some units
+  observed in matte/dark finishes.
+reference_image_urls: []
+data_confidence: partial
+sources:
+- field: '*'
+  url_or_citation: https://missilethreat.csis.org/missile/shahed-131-and-136/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,weight_g,mtow_g,max_speed_kmh,range_km,max_payload_g,control_protocol,gnss_support,acoustic_notes,airframe,visual_identifiers,category,description
+  url_or_citation: 'CSIS Missile Defense Project, ''Shahed-131 and -136'' (Missile Threat): length 3.3-3.5
+    m; wingspan 2.5-3 m; weight 200 kg; speed approx. 180 km/h; range 1,000-2,500 km (DIA estimate 2,500
+    km); payload 20-50 kg; ~50 hp two-stroke four-cylinder engine reverse-engineered from Limbach L-550;
+    GNSS antenna with preprogrammed flight path; delta wing with rear control fins and short nose cone.
+    https://missilethreat.csis.org/missile/shahed-131-and-136/'
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,max_payload_g,range_km,control_protocol,gnss_support,acoustic_notes,airframe,visual_identifiers,description
+  url_or_citation: 'Royal United Services Institute (RUSI), ''Russia''s Iranian-Made UAVs: A Technical
+    Profile'': Shahed-136 length 3.5 m, wingspan 2.5 m; carbon-fibre/honeycomb delta-wing airframe; ~50
+    hp two-stroke four-piston engine reverse-engineered from German Limbach L 550; commercial-grade INS
+    plus GPS and GLONASS; warhead approx. 20-40 kg; range estimated 1,000-2,000 km with analyst consensus
+    ~1,300-1,500 km. https://www.rusi.org/explore-our-research/publications/commentary/russias-iranian-made-uavs-technical-profile'
+  retrieved_at: '2026-06-15'
+- field: endurance_min,max_altitude_m,range_km,max_speed_kmh,weight_g,max_payload_g,control_protocol,gnss_support,acoustic_notes
+  url_or_citation: 'GlobalSecurity.org, ''Shahed-136 / Geran-2 Loitering Munition'': endurance up to ~11.5
+    h; typical operating altitude ~1,000 m; range 970-2,500 km (commonly cited 1,000-1,800 km); cruise
+    speed 160-220 km/h (typically ~180 km/h); launch weight ~200 kg; warhead 40-50 kg HE; GPS + INS (civilian-grade);
+    Mado MD-550 4-cylinder 2-stroke ~50 hp. https://www.globalsecurity.org/military/world/iran/shahed-136.htm'
+  retrieved_at: '2026-06-15'
+- field: range_km,max_payload_g
+  url_or_citation: 'U.S. Army Operational Environment Data Integration Network (ODIN), worldwide equipment
+    guide entry for Shahed-136: maximum range approx. 2,000 km (1,242 mi) carrying a ~40 kg (88 lb) warhead.'
+  retrieved_at: '2026-06-15'
+- field: model_name,aliases,manufacturer,manufacturer_country,length_mm,width_mm,weight_g,mtow_g,max_speed_kmh,range_km,max_payload_g,control_protocol,gnss_support,airframe,visual_identifiers,acoustic_notes
+  url_or_citation: https://en.wikipedia.org/wiki/HESA_Shahed_136
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,weight_g,mtow_g,max_speed_kmh,range_km,max_payload_g
+  url_or_citation: https://www.janes.com/osint-insights/defence-news/air/irgc-confirms-specs-for-shahed-136-attack-uav
+  retrieved_at: '2026-06-15'
+- field: control_freq_bands,video_freq_bands,control_protocol,gnss_support
+  url_or_citation: CSIS Missile Defense Project, 'Shahed-131 and -136' describes preprogrammed inertial
+    plus satellite-navigation guidance using a GNSS antenna and no command video/RF control link. https://missilethreat.csis.org/missile/shahed-131-and-136/
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported,remote_id_standard
+  url_or_citation: 'Regulatory basis: civil Remote ID broadcast requirements (FAA 14 CFR Part 89; EU Delegated
+    Regulations 2019/945 and 2019/947) apply to civil/commercial UAS. The Shahed-136 is a military one-way
+    attack munition outside the scope of those rules and no public source reports any Remote ID capability.'
+  retrieved_at: '2026-06-15'

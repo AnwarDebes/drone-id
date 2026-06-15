@@ -1,0 +1,80 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: tai-anka-s
+model_name: TAI Anka-S
+aliases:
+- Anka-S
+- TAI Anka
+- Anka
+- Turkish Aerospace Anka-S
+manufacturer: TAI
+manufacturer_country: TR
+category: military_strike
+airframe: fixed_wing
+description: The TAI Anka-S is the satellite-controlled serial-production variant of the Anka medium-altitude
+  long-endurance (MALE) unmanned aerial vehicle, developed by Turkish Aerospace Industries for the Turkish
+  Armed Forces. It is primarily an ISR platform providing real-time intelligence, surveillance, reconnaissance,
+  target acquisition and communications relay, and armed variants of the Anka family can carry precision-guided
+  munitions. The Anka-S adds beyond-line-of-sight satellite control to the baseline Anka design and began
+  deliveries in early 2017.
+length_mm: 8600.0
+width_mm: 17500.0
+height_mm: 3250.0
+diagonal_mm: null
+weight_g: null
+mtow_g: 1700000.0
+max_speed_kmh: 217.0
+range_km: 2500.0
+endurance_min: 1800.0
+max_altitude_m: 9144.0
+max_payload_g: 350000.0
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Line-of-sight (LOS) command/control and video datalink with a stated range greater than
+  250 km, plus beyond-line-of-sight control and data relay via a ViaSat VR-18C high-power airborne SATCOM
+  antenna (manufacturer-stated satellite range greater than 2,500 km); specific frequency bands are not
+  publicly disclosed in primary sources.
+gnss_support: []
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: null
+visual_identifiers: Medium-altitude long-endurance MALE drone with a distinctive V-tail (butterfly) empennage
+  and a rear-mounted three-blade pusher propeller driven by a single piston engine. Has a high-mounted
+  straight wing of about 17.5 m span, a bulbous nose housing a SATCOM antenna on the -S variant, a chin
+  electro-optical sensor turret, and retractable tricycle landing gear.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,manufacturer_country,category,airframe,description
+  url_or_citation: https://en.wikipedia.org/wiki/TAI_Anka
+  retrieved_at: '2026-06-15'
+- field: description,control_protocol
+  url_or_citation: https://www.airforce-technology.com/projects/anka-s-unmanned-aerial-vehicle/
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,height_mm,mtow_g,max_payload_g
+  url_or_citation: https://www.tusas.com/urunler/iha/operatif-stratejik-iha-sistemleri/anka
+  retrieved_at: '2026-06-15'
+- field: endurance_min,max_altitude_m,range_km,control_protocol
+  url_or_citation: https://www.tusas.com/urunler/iha/operatif-stratejik-iha-sistemleri/anka
+  retrieved_at: '2026-06-15'
+- field: length_mm,width_mm,mtow_g,max_payload_g
+  url_or_citation: https://en.wikipedia.org/wiki/TAI_Anka
+  retrieved_at: '2026-06-15'
+- field: max_speed_kmh
+  url_or_citation: https://en.wikipedia.org/wiki/TAI_Anka
+  retrieved_at: '2026-06-15'
+- field: max_altitude_m,endurance_min,max_payload_g
+  url_or_citation: https://www.airforce-technology.com/projects/anka-s-unmanned-aerial-vehicle/
+  retrieved_at: '2026-06-15'
+- field: control_protocol
+  url_or_citation: https://www.airforce-technology.com/projects/anka-s-unmanned-aerial-vehicle/
+  retrieved_at: '2026-06-15'
+- field: visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/TAI_Anka
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: Military MALE UAVs are state aircraft operated under military authority and fall outside
+    civil drone Remote ID regulations (e.g. FAA 14 CFR Part 89, EU Regulation 2019/945); no broadcast
+    civil Remote ID is implemented.
+  retrieved_at: '2026-06-15'

@@ -1,0 +1,69 @@
+# Generated from cited research (ingestion/research/) via convert_research.py.
+# manufacturer_country = producing company's country, NOT an operator nationality.
+slug: switchblade-300
+model_name: Switchblade 300
+aliases:
+- Switchblade 300 Block 20
+- Switchblade 300 Block 20C
+- LMAMS
+manufacturer: AeroVironment
+manufacturer_country: US
+category: military_strike
+airframe: fixed_wing
+description: The Switchblade 300 is a small, man-portable tube-launched loitering munition produced by
+  AeroVironment. It is a backpackable, electrically powered fixed-wing system in the very small (sub-2
+  m, single-soldier-carried) size class. The munition is ejected from a launch tube, after which its spring-loaded
+  wings and tail deploy for flight.
+length_mm: 495.0
+width_mm: 738.0
+height_mm: null
+diagonal_mm: null
+weight_g: 1680.0
+mtow_g: 3270.0
+max_speed_kmh: 161.0
+range_km: 30.0
+endurance_min: 20.0
+max_altitude_m: null
+max_payload_g: null
+control_freq_bands: []
+video_freq_bands: []
+control_protocol: Operator-in-the-loop via a cursor-on-target GPS and touchscreen fire control system
+  over an encrypted digital data link (DDL); provides real-time EO/IR video to the operator during flight,
+  with wave-off and recommit capability.
+gnss_support:
+- GPS
+remote_id_supported: false
+remote_id_standard: null
+radar_cross_section_class: null
+acoustic_notes: Electrically powered; AeroVironment and reference sources describe the small electric
+  airframe as quiet/difficult to detect. No published acoustic signature figures.
+visual_identifiers: Compact cylindrical tube-launched munition; flush-folded surfaces stowed in the launch
+  tube deploy after ejection into fixed wings and tail. Tube diameter approximately 76 mm; backpackable
+  single-operator system.
+reference_image_urls: []
+data_confidence: verified
+sources:
+- field: model_name,aliases,manufacturer,category,airframe,max_speed_kmh,range_km,endurance_min,weight_g,mtow_g,control_protocol,gnss_support,visual_identifiers
+  url_or_citation: https://www.avinc.com/solution/switchblade-300-block-20/
+  retrieved_at: '2026-06-15'
+- field: length_mm,visual_identifiers
+  url_or_citation: https://en.wikipedia.org/wiki/AeroVironment_Switchblade
+  retrieved_at: '2026-06-15'
+- field: aliases,length_mm,width_mm,max_speed_kmh,range_km,endurance_min
+  url_or_citation: https://www.army-technology.com/projects/switchblade-tactical-missile-system/
+  retrieved_at: '2026-06-15'
+- field: airframe,visual_identifiers,gnss_support,max_speed_kmh,range_km,endurance_min
+  url_or_citation: http://www.designation-systems.net/dusrm/app4/switchblade.html
+  retrieved_at: '2026-06-15'
+- field: manufacturer_country
+  url_or_citation: AeroVironment, Inc. is a US company headquartered in Arlington, Virginia (https://www.avinc.com)
+  retrieved_at: '2026-06-15'
+- field: remote_id_supported
+  url_or_citation: FAA Remote ID rule, 14 CFR Part 89, applies to civil unmanned aircraft registered/required
+    to be registered under 14 CFR Parts 47/48; US Government (military) aircraft fall outside this civil
+    consumer requirement. The Switchblade 300 is a military loitering munition and does not implement
+    FAA Remote ID. (https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89)
+  retrieved_at: '2026-06-15'
+- field: acoustic_notes
+  url_or_citation: https://english.iswnews.com/23587/military-knowledge-switchblade-loitering-munition/
+  retrieved_at: '2026-06-15'

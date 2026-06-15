@@ -1,0 +1,67 @@
+# General Atomics MQ-9A Reaper. Armed MALE fixed-wing UAV (hunter-killer).
+# manufacturer_country = US (General Atomics). Several nations operate the MQ-9;
+# this catalog records the producing country only, never the operator.
+model_name: MQ-9A Reaper
+aliases:
+  - Predator B
+  - MQ-9 Reaper
+  - Reaper
+manufacturer: General Atomics Aeronautical Systems
+manufacturer_country: US
+slug: mq-9a-reaper
+category: military_strike
+airframe: fixed_wing
+description: >-
+  The MQ-9A Reaper (also marketed as Predator B) is a turboprop-powered,
+  medium-altitude long-endurance (MALE) remotely piloted aircraft for armed
+  reconnaissance and precision strike. It offers endurance of over 27 hours, an
+  operating ceiling around 50,000 ft, and roughly 1,746 kg of total payload
+  supporting electro-optical/infrared sensors, multi-mode radar and guided
+  weapons, flown by a two-person crew from a ground control station.
+
+# physical (baseline MQ-9A; the Extended Range variant differs)
+length_mm: 11000      # 36 ft fuselage length
+width_mm: 20000       # 66 ft wingspan
+height_mm: 3810       # 12.5 ft (USAF); designation-systems lists 3.56 m
+mtow_g: 4760000       # 10,500 lb
+
+# performance
+max_speed_kmh: 445    # 240 KTAS (GA-ASI); cruise ~370 km/h; Wikipedia cites higher max
+range_km: 1850        # 1,150 mi (USAF)
+endurance_min: 1620   # 27 h
+max_altitude_m: 15240 # 50,000 ft
+max_payload_g: 1746000 # 3,850 lb total (incl. ~1,361 kg external stores)
+
+# comms (general datalink architecture is published; exact frequencies are not)
+control_freq_bands: ["C-band", "Ku-band"]
+control_protocol: >-
+  Dual datalink: C-band line-of-sight (LOS) for launch and recovery, and Ku-band
+  SATCOM beyond-line-of-sight (BLOS) for mission control. Specific channel
+  frequencies are not publicly published.
+
+# detection signatures
+remote_id_supported: false   # military aircraft, outside civil Remote ID scope
+visual_identifiers: >-
+  Turboprop pusher-propeller MALE UAV with a bulged forward fuselage/nose radome,
+  a Y-shaped tail with downward-canted V-tail surfaces plus a ventral fin, narrow
+  high-aspect-ratio wings with underwing hardpoints, and a chin-mounted EO/IR turret.
+
+reference_image_urls: []
+
+data_confidence: verified
+sources:
+  - field: "endurance_min, max_altitude_m, max_speed_kmh, max_payload_g, description"
+    url_or_citation: "https://www.ga-asi.com/remotely-piloted-aircraft/mq-9a"
+    retrieved_at: 2026-06-14
+  - field: "length_mm, width_mm, height_mm, mtow_g, range_km, endurance_min, max_altitude_m"
+    url_or_citation: "https://www.airandspaceforces.com/weapons/mq-9/ (republishes USAF MQ-9 fact sheet; af.mil blocked automated fetch)"
+    retrieved_at: 2026-06-14
+  - field: "length_mm, width_mm, height_mm, mtow_g, max_speed_kmh, max_payload_g, visual_identifiers"
+    url_or_citation: "https://www.designation-systems.net/dusrm/app2/q-9.html"
+    retrieved_at: 2026-06-14
+  - field: "control_freq_bands, control_protocol"
+    url_or_citation: "https://www.airforce-technology.com/projects/predator-uav/"
+    retrieved_at: 2026-06-14
+  - field: "remote_id_supported"
+    url_or_citation: "Regulatory scope: military aircraft, not a civil-registered small UAS subject to FAA Part 89 / ASTM F3411 broadcast Remote ID. No source indicates civil Remote ID broadcast support."
+    retrieved_at: 2026-06-14
